@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "kind": "lab_scan",
+  "scan_id": "c18f7d12-206c-4446-9ca4-eb09f05c21ee",
+  "run_id": "b-vm-evaluation-001",
+  "network": "network_b",
+  "IS_SCAN": 1,
+  "status": "completed",
+  "config_sha256": "d2bdf731bdc1a8c8fe61d6276fbdad524cc0237573bdc74ca7e1d87461bbe7c7",
+  "command": [
+    "nmap",
+    "-sT",
+    "-Pn",
+    "-n",
+    "-r",
+    "--max-parallelism",
+    "1",
+    "--max-retries",
+    "0",
+    "--scan-delay",
+    "3000ms",
+    "-p",
+    "21-25,80,443,8080",
+    "10.64.0.11",
+    "10.64.0.12",
+    "10.64.0.13"
+  ],
+  "scan_profile": "low_intensity",
+  "settings": {
+    "ports": "21-25,80,443,8080",
+    "delay_milliseconds": 3000,
+    "max_retries": 0,
+    "timeout_seconds": 300
+  },
+  "targets": [
+    "10.64.0.11",
+    "10.64.0.12",
+    "10.64.0.13"
+  ],
+  "start_timestamp": 1792610368.3380747,
+  "end_timestamp": 1792610392.3703723,
+  "returncode": 0,
+  "stdout": "Starting Nmap 7.98 ( https://nmap.org ) at 2026-10-21 15:19 -0400\nNmap scan report for 10.64.0.11\nHost is up (0.000015s latency).\n\nPORT     STATE  SERVICE\n21/tcp   open   ftp\n22/tcp   open   ssh\n23/tcp   closed telnet\n24/tcp   closed priv-mail\n25/tcp   closed smtp\n80/tcp   open   http\n443/tcp  open   https\n8080/tcp open   http-proxy\n\nNmap scan report for 10.64.0.12\nHost is up (0.000012s latency).\n\nPORT     STATE  SERVICE\n21/tcp   open   ftp\n22/tcp   open   ssh\n23/tcp   closed telnet\n24/tcp   closed priv-mail\n25/tcp   closed smtp\n80/tcp   open   http\n443/tcp  open   https\n8080/tcp open   http-proxy\n\nNmap scan report for 10.64.0.13\nHost is up (0.000012s latency).\n\nPORT     STATE  SERVICE\n21/tcp   open   ftp\n22/tcp   open   ssh\n23/tcp   closed telnet\n24/tcp   closed priv-mail\n25/tcp   closed smtp\n80/tcp   open   http\n443/tcp  open   https\n8080/tcp open   http-proxy\n\nNmap done: 3 IP addresses (3 hosts up) scanned in 24.03 seconds\n",
+  "stderr": "Warning: --min-parallelism and --max-parallelism are ignored with --scan-delay.\n"
+}

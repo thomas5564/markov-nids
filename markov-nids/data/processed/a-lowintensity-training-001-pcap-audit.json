@@ -1,0 +1,140 @@
+{
+  "pcap_sha256": "236e7a125b114503cf68bd49e6c239ee940d920319c68de9d7c4c793e145d87f",
+  "source_csv_sha256": "ca8a8479e5ca4108142bfa2e95e1c194e0accc5979f12f4db0821e83a3fa40e1",
+  "csv_replay_matches_all_74_rows": true,
+  "sequence_anchors": [
+    {
+      "time": 1792559130.976188,
+      "target": "10.64.0.11",
+      "port": 21,
+      "source": "192.168.64.1",
+      "sport": 61146
+    },
+    {
+      "time": 1792559130.976786,
+      "target": "10.64.0.12",
+      "port": 21,
+      "source": "192.168.64.1",
+      "sport": 61147
+    },
+    {
+      "time": 1792559130.977238,
+      "target": "10.64.0.13",
+      "port": 21,
+      "source": "192.168.64.1",
+      "sport": 61148
+    },
+    {
+      "time": 1792559133.982351,
+      "target": "10.64.0.12",
+      "port": 22,
+      "source": "192.168.64.1",
+      "sport": 61151
+    },
+    {
+      "time": 1792559133.983196,
+      "target": "10.64.0.13",
+      "port": 22,
+      "source": "192.168.64.1",
+      "sport": 61152
+    },
+    {
+      "time": 1792559133.983995,
+      "target": "10.64.0.11",
+      "port": 22,
+      "source": "192.168.64.1",
+      "sport": 61153
+    },
+    {
+      "time": 1792559136.988264,
+      "target": "10.64.0.13",
+      "port": 23,
+      "source": "192.168.64.1",
+      "sport": 61156
+    },
+    {
+      "time": 1792559136.989043,
+      "target": "10.64.0.11",
+      "port": 23,
+      "source": "192.168.64.1",
+      "sport": 61157
+    },
+    {
+      "time": 1792559136.989856,
+      "target": "10.64.0.12",
+      "port": 23,
+      "source": "192.168.64.1",
+      "sport": 61158
+    },
+    {
+      "time": 1792559139.993848,
+      "target": "10.64.0.11",
+      "port": 24,
+      "source": "192.168.64.1",
+      "sport": 61159
+    },
+    {
+      "time": 1792559139.994659,
+      "target": "10.64.0.12",
+      "port": 24,
+      "source": "192.168.64.1",
+      "sport": 61160
+    },
+    {
+      "time": 1792559139.995306,
+      "target": "10.64.0.13",
+      "port": 24,
+      "source": "192.168.64.1",
+      "sport": 61161
+    },
+    {
+      "time": 1792559142.999266,
+      "target": "10.64.0.12",
+      "port": 25,
+      "source": "192.168.64.1",
+      "sport": 61186
+    },
+    {
+      "time": 1792559142.999884,
+      "target": "10.64.0.13",
+      "port": 25,
+      "source": "192.168.64.1",
+      "sport": 61187
+    },
+    {
+      "time": 1792559143.000533,
+      "target": "10.64.0.11",
+      "port": 25,
+      "source": "192.168.64.1",
+      "sport": 61188
+    },
+    {
+      "time": 1792559152.013451,
+      "target": "10.64.0.12",
+      "port": 8080,
+      "source": "192.168.64.1",
+      "sport": 61278
+    },
+    {
+      "time": 1792559152.014273,
+      "target": "10.64.0.13",
+      "port": 8080,
+      "source": "192.168.64.1",
+      "sport": 61279
+    },
+    {
+      "time": 1792559152.015056,
+      "target": "10.64.0.11",
+      "port": 8080,
+      "source": "192.168.64.1",
+      "sport": 61280
+    }
+  ],
+  "packet_interval": [
+    1792559130.976188,
+    1792559152.0150568
+  ],
+  "anchor_method": "Unique port-24 SYN per target, then unique matching 21/22/23/25/8080 probes at configured 3-second spacing within 0.2s.",
+  "attribution_limit": "Concurrent 80/443 probes can be ambiguous; not assigned wholesale to scanner.",
+  "selection": "59 full windows in generation interval; exclude packet-partial first window and post-generation tail."
+}

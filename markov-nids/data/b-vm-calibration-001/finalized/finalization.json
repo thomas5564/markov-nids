@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "run_id": "b-vm-calibration-001",
+  "dataset_sha256": "915f947c110807bf34e41b4113e256f732847ba4d17ad695e2d70e562b1e8d25",
+  "ordering": {
+    "packet_count": 33478,
+    "backward_adjacent_pairs": 81,
+    "policy": "Stable timestamp sort; original record bytes and timestamp precision preserved",
+    "original_pcap_sha256": "3b3a77e88c0b482daa2b3ad716eeb055b19942f4d2ec04337e11aaff3a252f5d",
+    "sorted_pcap_sha256": "366f8e2c1f9414fc00855ff044dc3c7076d7813d496aa873c8c66f4262fb95dc"
+  }
+}

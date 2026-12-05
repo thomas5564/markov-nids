@@ -1,0 +1,94 @@
+{
+  "network": "network_b",
+  "role": "adaptation",
+  "run_ids": [
+    "b-adaptation-001"
+  ],
+  "csv": "b-adaptation-001.csv",
+  "sha256": "c4199c0ef27901db480e7dcba100a45b518c6e4db41374396c1a042a39c43a47",
+  "pcap": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/b-adaptation-001.pcap",
+  "pcap_sha256": "4169ed1e23569c058aaae3ac7292124410335a778ede4205aeb3fc326fde7473",
+  "source_windows": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/b-adaptation-001-windows.csv",
+  "source_windows_sha256": "8e9767ce17700280401fd5494ed4449ddadc28e5d343239023ff36852fd7d676",
+  "generator_metadata": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/network_b-benign-run-1792595810-1792597225780396000.json",
+  "generator_metadata_sha256": "9e820b9752330af46ad1303b8e97c86648cf3e95d2639ea94e6e5738a01754a0",
+  "scan_metadata": [
+    {
+      "path": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/b-adaptation-001-scan1.json",
+      "sha256": "68702c99ac0c6cc327724212542551f6880cb27f7d46ff2e72044f451d619bb9"
+    },
+    {
+      "path": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/b-adaptation-001-scan2.json",
+      "sha256": "c959f8e7ab6099c17eff8c714255be90c47d62982485c0293014eaf0c68aee9c"
+    },
+    {
+      "path": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/b-adaptation-001-scan3.json",
+      "sha256": "19b4224c83bde04a82015c32640feb76115c0da32daa971e441f3dc734b4dd60"
+    },
+    {
+      "path": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/b-adaptation-001-scan4.json",
+      "sha256": "15ec50d5f7bc2322a1aca57f63b9ae1a0df6b1b674da061630587a599263439f"
+    }
+  ],
+  "effective_profile": {
+    "avg_connection_duration_seconds": 71.14933192545713,
+    "closed_ports": [
+      23,
+      25
+    ],
+    "connection_rate_per_second": 1.0,
+    "num_clients": 1,
+    "port_distribution": {
+      "80": 0.13071895424836602,
+      "443": 0.869281045751634
+    },
+    "profile_name": "network_b",
+    "protocol_mix": {
+      "tcp": 1.0
+    },
+    "rejection_probability": 0.00784313725490196,
+    "seed": 2301,
+    "target_subnet": "10.64.0.0/24",
+    "window_port_pools": {
+      "busy": [
+        80,
+        443
+      ],
+      "normal": [
+        80,
+        443
+      ],
+      "quiet": [
+        80,
+        443
+      ]
+    },
+    "window_rate_multipliers": {
+      "busy": 1.8,
+      "normal": 1.0,
+      "quiet": 0.2
+    },
+    "window_state_probabilities": {
+      "busy": 0.25,
+      "normal": 0.5,
+      "quiet": 0.25
+    }
+  },
+  "config_sha256": "bab8e8aabdf9980b57722efca91d0711f868db45ee2b091c80c0386f962ec29c",
+  "packet_audit": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/b-adaptation-001-pcap-audit.json",
+  "packet_audit_sha256": "c8967c9245f3ec618e22e8ef2cdc852cd3acab65a91ea54292db69ae7ea03736",
+  "label_policy": "Packet-anchor half-open overlap with 1 microsecond endpoint extension",
+  "selected_interval": [
+    1792565940,
+    1792567230
+  ],
+  "provenance_status": "provisional_clock_discrepancy",
+  "limitations": [
+    "Provisional exploratory dataset: large and changing Mac/VM clock discrepancy; not suitable for confirmatory timing claims.",
+    "Labels use packet-time scan-exclusive port sequence, not Mac process intervals; no clock correction applied.",
+    "Selection uses first full captured window through last observed attempt window; differs from generation-time selection because clocks are not aligned.",
+    "Four scans and 13 correlated positive windows; tiny fractions can contain no positive labels.",
+    "Clock rate stability is not established; nominal packet-time 10-second windows may not equal wall-clock 10 seconds."
+  ],
+  "created_at_utc": "2026-10-21T17:01:37.305278+00:00"
+}

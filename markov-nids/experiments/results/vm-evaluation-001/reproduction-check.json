@@ -1,0 +1,11 @@
+{
+  "status": "reproduced",
+  "summary_sha256": "acfaf0bf20fb904bf0f31402ef721ffbaa0c115f2944e05405a5ad5e67171c3a",
+  "evaluator_sha256": "b5667dfc1c968ec6bbd70080fd184c4929d00178691cd36da12df7d5c348b3dd",
+  "checks": [
+    "all conditions reproduce exactly",
+    "all metrics and timestamped prediction CSVs byte-identical",
+    "all model and partition source hashes unchanged"
+  ],
+  "note": "Fresh reporting pass only; no fitting or parameter changes."
+}

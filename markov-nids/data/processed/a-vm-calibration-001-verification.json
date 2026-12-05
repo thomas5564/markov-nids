@@ -1,0 +1,16 @@
+{
+  "status": "verified",
+  "run_id": "a-vm-calibration-001",
+  "rows": 78,
+  "positive_windows": 0,
+  "clock_samples": 1598,
+  "max_clock_error_seconds": 0.0012277590612939093,
+  "checks": [
+    "all imported source hashes match",
+    "stable sort and offline feature replay match byte-for-byte",
+    "regenerated labels match byte-for-byte",
+    "benign-only calibration and empty scan schedule"
+  ],
+  "manifest_sha256": "fa808f0bd30655be6413f9ea9ae2b47817fc60b34d65cda5ed786402bd25463f",
+  "note": "Original Ubuntu paths preserved; imported files explicitly mapped to local session."
+}

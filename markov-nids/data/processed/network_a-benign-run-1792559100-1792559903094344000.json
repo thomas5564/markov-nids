@@ -1,0 +1,170 @@
+{
+  "IS_SCAN": 0,
+  "config_sha256": "bab8e8aabdf9980b57722efca91d0711f868db45ee2b091c80c0386f962ec29c",
+  "connected": 2488,
+  "duration_seconds": 600.0,
+  "events": 2500,
+  "failed": 12,
+  "network": "network_a",
+  "outcome_mismatches": 0,
+  "profile": {
+    "avg_connection_duration_seconds": 40.05395571967146,
+    "closed_ports": [
+      23,
+      25
+    ],
+    "connection_rate_per_second": 4.539558256023195,
+    "num_clients": 1,
+    "port_distribution": {
+      "21": 0.0035322364674557124,
+      "22": 0.008111061517861265,
+      "80": 0.2625244332261093,
+      "443": 0.7252858879842397,
+      "8080": 0.0005463808043341081
+    },
+    "profile_name": "network_a",
+    "protocol_mix": {
+      "tcp": 1.0
+    },
+    "rejection_probability": 0.007175043851690558,
+    "seed": 1301,
+    "target_subnet": "10.64.0.0/24",
+    "window_port_pools": {
+      "busy": [
+        21,
+        22,
+        80,
+        443,
+        8080
+      ],
+      "normal": [
+        21,
+        22,
+        80,
+        443,
+        8080
+      ],
+      "quiet": [
+        21,
+        22,
+        80,
+        443,
+        8080
+      ]
+    },
+    "window_rate_multipliers": {
+      "busy": 2.368010528275024,
+      "normal": 0.5644288752076637,
+      "quiet": 0.09733262232962737
+    },
+    "window_state_probabilities": {
+      "busy": 0.3305870236869207,
+      "normal": 0.325437693099897,
+      "quiet": 0.34397528321318227
+    }
+  },
+  "rejection_probability": 0.007175043851690558,
+  "run_end_timestamp": 1792559903.086422,
+  "run_start_timestamp": 1792559100.0,
+  "seed": 1301,
+  "window_port_pools": {
+    "busy": [
+      21,
+      22,
+      80,
+      443,
+      8080
+    ],
+    "normal": [
+      21,
+      22,
+      80,
+      443,
+      8080
+    ],
+    "quiet": [
+      21,
+      22,
+      80,
+      443,
+      8080
+    ]
+  },
+  "window_rate_multipliers": {
+    "busy": 2.368010528275024,
+    "normal": 0.5644288752076637,
+    "quiet": 0.09733262232962737
+  },
+  "window_seconds": 10.0,
+  "window_state_probabilities": {
+    "busy": 0.3305870236869207,
+    "normal": 0.325437693099897,
+    "quiet": 0.34397528321318227
+  },
+  "window_states": {
+    "0": "busy",
+    "1": "busy",
+    "2": "normal",
+    "3": "quiet",
+    "4": "busy",
+    "5": "normal",
+    "6": "normal",
+    "7": "quiet",
+    "8": "quiet",
+    "9": "normal",
+    "10": "busy",
+    "11": "normal",
+    "12": "normal",
+    "13": "normal",
+    "14": "busy",
+    "15": "normal",
+    "16": "normal",
+    "17": "quiet",
+    "18": "normal",
+    "19": "busy",
+    "20": "busy",
+    "21": "quiet",
+    "22": "busy",
+    "23": "busy",
+    "24": "quiet",
+    "25": "busy",
+    "26": "busy",
+    "27": "quiet",
+    "28": "normal",
+    "29": "normal",
+    "30": "normal",
+    "31": "busy",
+    "32": "quiet",
+    "33": "normal",
+    "34": "quiet",
+    "35": "busy",
+    "36": "quiet",
+    "37": "normal",
+    "38": "normal",
+    "39": "busy",
+    "40": "normal",
+    "41": "busy",
+    "42": "quiet",
+    "43": "normal",
+    "44": "normal",
+    "45": "quiet",
+    "46": "quiet",
+    "47": "normal",
+    "48": "busy",
+    "49": "quiet",
+    "50": "normal",
+    "51": "quiet",
+    "52": "quiet",
+    "54": "busy",
+    "55": "normal",
+    "58": "normal",
+    "59": "quiet",
+    "60": "quiet",
+    "61": "busy",
+    "62": "busy",
+    "63": "quiet",
+    "64": "normal",
+    "65": "quiet",
+    "66": "normal"
+  }
+}

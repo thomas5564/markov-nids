@@ -1,0 +1,43 @@
+{
+  "run_id": "a-training-002",
+  "source_rows": 82,
+  "selected_rows": 60,
+  "excluded_post_generation_rows": 22,
+  "class_counts": {
+    "benign": 49,
+    "scan": 11
+  },
+  "feature_totals": {
+    "connection_attempt_count": 5518,
+    "completed_handshake_count": 2447,
+    "rejected_attempt_count": 3071
+  },
+  "scan_interval": {
+    "start": 1792550862.349291,
+    "end": 1792550968.489303
+  },
+  "extra_counts_above_benign_runner": {
+    "attempts": 3075,
+    "handshakes": 15,
+    "rejections": 3060
+  },
+  "markov_score_min": 1.5432981099295555,
+  "markov_score_max": 4.442651256490317,
+  "markov_calibration_unchanged": true,
+  "labeled_manifest_sha256": "a31b6c6bd575a2906d903e8b0150a7739cd99b5519a1a6ec71448419dad739b9",
+  "augmented_manifest_sha256": "ea6168913f1b0545debc9c5e6a97c6ded433a1b3546202fbcee4f2c65d3f2cac",
+  "checks": [
+    "Source windows continuous and count features valid",
+    "Scan lies within generation interval",
+    "Scan config hash matches current config",
+    "Both classes present",
+    "Enhanced source rows, labels and scores verified by training_data",
+    "Baseline and enhanced rows identical",
+    "Calibration model hash unchanged"
+  ],
+  "limitations": [
+    "Imported window CSV and metadata only; raw PCAP remains in Ubuntu and was not independently hashed or inspected here.",
+    "Ground truth assumes a controlled run, complete scan metadata and clock alignment; process intervals approximate scan packet timing.",
+    "First selected window is assumed fully observed from the capture-before-generator workflow; raw PCAP start has not been independently checked."
+  ]
+}

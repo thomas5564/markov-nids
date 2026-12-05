@@ -1,0 +1,23 @@
+{
+  "run_id": "a-calibration-001",
+  "selected_windows": 60,
+  "excluded_windows": 265,
+  "feature_totals": {
+    "connection_attempt_count": 2109,
+    "completed_handshake_count": 2093,
+    "rejected_attempt_count": 16
+  },
+  "unique_states": 4,
+  "possible_states": 81,
+  "transitions": 59,
+  "unique_transition_pairs": 15,
+  "state_counts": {
+    "(2, 1, 2, 0)": 11,
+    "(2, 2, 2, 0)": 37,
+    "(2, 2, 2, 1)": 8,
+    "(2, 2, 2, 2)": 4
+  },
+  "calibration_manifest_sha256": "7e85ccbdd43f909d6f8bd703ec6d2cf3129062fa5d0eae2ceb532d628c3902d7",
+  "model_sha256": "87c6dc768221dd7cbbec89c529b3ae98877aa581aa919d0c9edc075bb8ad16dd",
+  "status": "Initial calibration only; sparse state coverage is not a sufficiency or detection-performance claim."
+}

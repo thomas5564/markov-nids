@@ -1,0 +1,9 @@
+run,capture,windows,enhanced_only_correct,baseline_only_correct,both_correct,both_wrong,enhanced_only_correct_scan,enhanced_only_correct_benign,baseline_only_correct_scan,baseline_only_correct_benign,mcnemar_exact_p,mcnemar_exact_p_scipy
+direct,1,95,5,5,80,5,5,0,0,5,,
+A-fixed,1,95,5,0,84,6,5,0,0,0,,
+direct,2,86,5,0,81,0,5,0,0,0,,
+A-fixed,2,86,3,2,79,2,3,0,0,2,,
+direct,3,94,5,3,82,4,5,0,0,3,,
+A-fixed,3,94,4,0,85,5,4,0,0,0,,
+direct,pooled,275,15,8,243,9,15,0,0,8,0.21004,0.21004
+A-fixed,pooled,275,12,2,248,13,12,0,0,2,0.0129395,0.0129395

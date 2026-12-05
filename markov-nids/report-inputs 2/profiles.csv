@@ -1,0 +1,50 @@
+network,parameter,reference_value,effective_value,source
+network_a,reference_dataset,CICIDS2017 Monday,(synthetic generator),data/reference/network_a/profile.json
+network_a,reference_aggregate_rate_per_second_raw,4.539558256023195,,data/reference/network_a/profile.json
+network_a,connection_rate_per_second,4.539558256023195,4.539558256023195,data/reference/parameterization.json networks.network_a.reference_controls; experiments/plans/fresh-b-replication-001/config.yaml traffic.profiles.network_a
+network_a,avg_connection_duration_seconds,40.05395571967146,40.05395571967146,data/reference/parameterization.json networks.network_a.reference_controls; experiments/plans/fresh-b-replication-001/config.yaml traffic.profiles.network_a
+network_a,rejection_probability,0.007175043851690558,0.007175043851690558,data/reference/parameterization.json networks.network_a.reference_controls; experiments/plans/fresh-b-replication-001/config.yaml traffic.profiles.network_a
+network_a,num_clients,1,1,data/reference/parameterization.json networks.network_a.reference_controls; experiments/plans/fresh-b-replication-001/config.yaml traffic.profiles.network_a
+network_a,port_distribution[21],0.0035322364674557124,0.0035322364674557124,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_a,port_distribution[22],0.008111061517861265,0.008111061517861265,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_a,port_distribution[80],0.2625244332261093,0.2625244332261093,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_a,port_distribution[443],0.7252858879842397,0.7252858879842397,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_a,port_distribution[8080],0.0005463808043341081,0.0005463808043341081,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_a,window_state_probability[quiet],0.34397528321318227,0.34397528321318227,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_a,window_rate_multiplier[quiet],0.09733262232962737,0.09733262232962737,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_a,window_port_pool[quiet],21 22 80 443 8080,21 22 80 443 8080,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_a,window_state_probability[normal],0.325437693099897,0.325437693099897,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_a,window_rate_multiplier[normal],0.5644288752076637,0.5644288752076637,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_a,window_port_pool[normal],21 22 80 443 8080,21 22 80 443 8080,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_a,window_state_probability[busy],0.3305870236869207,0.3305870236869207,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_a,window_rate_multiplier[busy],2.368010528275024,2.368010528275024,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_a,window_port_pool[busy],21 22 80 443 8080,21 22 80 443 8080,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_a,expected_attempts_per_second (rate x E[multiplier]),,4.539558,computed from experiments/plans/fresh-b-replication-001/config.yaml
+network_a,effective_expected_attempts_per_second (recorded),,4.539558256023195,data/reference/parameterization.json
+network_a,design_overrides,,{},data/reference/parameterization.json
+network_a,closed_ports (rejection targets),n/a,23 25,experiments/plans/fresh-b-replication-001/config.yaml network.closed_server_ports
+network_a,open_server_ports,n/a,21 22 80 443 8080,experiments/plans/fresh-b-replication-001/config.yaml network.server_ports
+network_a,seed (profile default; per-capture seeds override),n/a,101,experiments/plans/fresh-b-replication-001/config.yaml traffic.profiles.network_a.seed
+network_b,reference_dataset,CTU-IDSEVAL-6 benign user traffic,(synthetic generator),data/reference/network_b/profile.json
+network_b,reference_aggregate_rate_per_second_raw,0.009370192828575746,,data/reference/network_b/profile.json
+network_b,connection_rate_per_second,0.009370192828575746,1.0,data/reference/parameterization.json networks.network_b.reference_controls; experiments/plans/fresh-b-replication-001/config.yaml traffic.profiles.network_b
+network_b,avg_connection_duration_seconds,71.14933192545713,71.14933192545713,data/reference/parameterization.json networks.network_b.reference_controls; experiments/plans/fresh-b-replication-001/config.yaml traffic.profiles.network_b
+network_b,rejection_probability,0.00784313725490196,0.00784313725490196,data/reference/parameterization.json networks.network_b.reference_controls; experiments/plans/fresh-b-replication-001/config.yaml traffic.profiles.network_b
+network_b,num_clients,1,1,data/reference/parameterization.json networks.network_b.reference_controls; experiments/plans/fresh-b-replication-001/config.yaml traffic.profiles.network_b
+network_b,port_distribution[80],0.13071895424836602,0.13071895424836602,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_b,port_distribution[443],0.869281045751634,0.869281045751634,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_b,window_state_probability[quiet],0.9878721058434399,0.25,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_b,window_rate_multiplier[quiet],0.0,0.2,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_b,window_port_pool[quiet],80 443,80 443,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_b,window_state_probability[normal],0.0,0.5,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_b,window_rate_multiplier[normal],0.0,1.0,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_b,window_port_pool[normal],80 443,80 443,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_b,window_state_probability[busy],0.012127894156560088,0.25,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_b,window_rate_multiplier[busy],82.45454545454545,1.8,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_b,window_port_pool[busy],80 443,80 443,data/reference/parameterization.json; experiments/plans/fresh-b-replication-001/config.yaml
+network_b,expected_attempts_per_second (rate x E[multiplier]),,1.0,computed from experiments/plans/fresh-b-replication-001/config.yaml
+network_b,effective_expected_attempts_per_second (recorded),,1.0,data/reference/parameterization.json
+network_b,design_overrides,,"{""connection_rate_per_second"": 1.0, ""window_rate_multipliers"": {""busy"": 1.8, ""normal"": 1.0, ""quiet"": 0.2}, ""window_state_probabilities"": {""busy"": 0.25, ""normal"": 0.5, ""quiet"": 0.25}}",data/reference/parameterization.json
+network_b,closed_ports (rejection targets),n/a,23 25,experiments/plans/fresh-b-replication-001/config.yaml network.closed_server_ports
+network_b,open_server_ports,n/a,21 22 80 443 8080,experiments/plans/fresh-b-replication-001/config.yaml network.server_ports
+network_b,seed (profile default; per-capture seeds override),n/a,202,experiments/plans/fresh-b-replication-001/config.yaml traffic.profiles.network_b.seed

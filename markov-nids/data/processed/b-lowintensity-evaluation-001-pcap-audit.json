@@ -1,0 +1,334 @@
+{
+  "pcap": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/b-lowintensity-evaluation-001.pcap",
+  "pcap_sha256": "1e48d6fd8180e3b00794f0f4fe163298eb9d2f3728e89e4d15f946ef6724e7fd",
+  "source_windows_sha256": "8e1cedf8ffe3496b181f68429d385aaa9fdbd8c9cb1f6abb7ce232f4d152ed01",
+  "all_replayed_csv_rows_match": true,
+  "windows": 105,
+  "scan_exclusive_ports": [
+    21,
+    22,
+    24,
+    8080
+  ],
+  "scan_exclusive_syns": [
+    {
+      "timestamp": 1792557425.968113,
+      "source": "192.168.64.1",
+      "source_port": 60163,
+      "target": "10.64.0.11",
+      "destination_port": 21
+    },
+    {
+      "timestamp": 1792557425.968894,
+      "source": "192.168.64.1",
+      "source_port": 60164,
+      "target": "10.64.0.12",
+      "destination_port": 21
+    },
+    {
+      "timestamp": 1792557425.969616,
+      "source": "192.168.64.1",
+      "source_port": 60165,
+      "target": "10.64.0.13",
+      "destination_port": 21
+    },
+    {
+      "timestamp": 1792557428.97328,
+      "source": "192.168.64.1",
+      "source_port": 60166,
+      "target": "10.64.0.12",
+      "destination_port": 22
+    },
+    {
+      "timestamp": 1792557428.973999,
+      "source": "192.168.64.1",
+      "source_port": 60167,
+      "target": "10.64.0.13",
+      "destination_port": 22
+    },
+    {
+      "timestamp": 1792557428.97462,
+      "source": "192.168.64.1",
+      "source_port": 60168,
+      "target": "10.64.0.11",
+      "destination_port": 22
+    },
+    {
+      "timestamp": 1792557434.983428,
+      "source": "192.168.64.1",
+      "source_port": 60175,
+      "target": "10.64.0.11",
+      "destination_port": 24
+    },
+    {
+      "timestamp": 1792557434.984229,
+      "source": "192.168.64.1",
+      "source_port": 60176,
+      "target": "10.64.0.12",
+      "destination_port": 24
+    },
+    {
+      "timestamp": 1792557434.984919,
+      "source": "192.168.64.1",
+      "source_port": 60177,
+      "target": "10.64.0.13",
+      "destination_port": 24
+    },
+    {
+      "timestamp": 1792557446.999952,
+      "source": "192.168.64.1",
+      "source_port": 60193,
+      "target": "10.64.0.12",
+      "destination_port": 8080
+    },
+    {
+      "timestamp": 1792557447.000782,
+      "source": "192.168.64.1",
+      "source_port": 60194,
+      "target": "10.64.0.13",
+      "destination_port": 8080
+    },
+    {
+      "timestamp": 1792557447.001436,
+      "source": "192.168.64.1",
+      "source_port": 60195,
+      "target": "10.64.0.11",
+      "destination_port": 8080
+    }
+  ],
+  "first_exclusive_syn": 1792557425.968113,
+  "last_exclusive_syn": 1792557447.001436,
+  "all_target_syns_during_anchor_interval": [
+    {
+      "timestamp": 1792557425.968113,
+      "source": "192.168.64.1",
+      "source_port": 60163,
+      "target": "10.64.0.11",
+      "destination_port": 21
+    },
+    {
+      "timestamp": 1792557425.968894,
+      "source": "192.168.64.1",
+      "source_port": 60164,
+      "target": "10.64.0.12",
+      "destination_port": 21
+    },
+    {
+      "timestamp": 1792557425.969616,
+      "source": "192.168.64.1",
+      "source_port": 60165,
+      "target": "10.64.0.13",
+      "destination_port": 21
+    },
+    {
+      "timestamp": 1792557428.97328,
+      "source": "192.168.64.1",
+      "source_port": 60166,
+      "target": "10.64.0.12",
+      "destination_port": 22
+    },
+    {
+      "timestamp": 1792557428.973999,
+      "source": "192.168.64.1",
+      "source_port": 60167,
+      "target": "10.64.0.13",
+      "destination_port": 22
+    },
+    {
+      "timestamp": 1792557428.97462,
+      "source": "192.168.64.1",
+      "source_port": 60168,
+      "target": "10.64.0.11",
+      "destination_port": 22
+    },
+    {
+      "timestamp": 1792557429.491339,
+      "source": "192.168.64.1",
+      "source_port": 60169,
+      "target": "10.64.0.12",
+      "destination_port": 443
+    },
+    {
+      "timestamp": 1792557431.026515,
+      "source": "192.168.64.1",
+      "source_port": 60170,
+      "target": "10.64.0.11",
+      "destination_port": 80
+    },
+    {
+      "timestamp": 1792557431.978045,
+      "source": "192.168.64.1",
+      "source_port": 60171,
+      "target": "10.64.0.13",
+      "destination_port": 23
+    },
+    {
+      "timestamp": 1792557431.978792,
+      "source": "192.168.64.1",
+      "source_port": 60172,
+      "target": "10.64.0.11",
+      "destination_port": 23
+    },
+    {
+      "timestamp": 1792557431.979301,
+      "source": "192.168.64.1",
+      "source_port": 60173,
+      "target": "10.64.0.12",
+      "destination_port": 23
+    },
+    {
+      "timestamp": 1792557433.49135,
+      "source": "192.168.64.1",
+      "source_port": 60174,
+      "target": "10.64.0.11",
+      "destination_port": 443
+    },
+    {
+      "timestamp": 1792557434.983428,
+      "source": "192.168.64.1",
+      "source_port": 60175,
+      "target": "10.64.0.11",
+      "destination_port": 24
+    },
+    {
+      "timestamp": 1792557434.984229,
+      "source": "192.168.64.1",
+      "source_port": 60176,
+      "target": "10.64.0.12",
+      "destination_port": 24
+    },
+    {
+      "timestamp": 1792557434.984919,
+      "source": "192.168.64.1",
+      "source_port": 60177,
+      "target": "10.64.0.13",
+      "destination_port": 24
+    },
+    {
+      "timestamp": 1792557435.711605,
+      "source": "192.168.64.1",
+      "source_port": 60178,
+      "target": "10.64.0.11",
+      "destination_port": 443
+    },
+    {
+      "timestamp": 1792557437.985348,
+      "source": "192.168.64.1",
+      "source_port": 60179,
+      "target": "10.64.0.12",
+      "destination_port": 25
+    },
+    {
+      "timestamp": 1792557437.986466,
+      "source": "192.168.64.1",
+      "source_port": 60180,
+      "target": "10.64.0.13",
+      "destination_port": 25
+    },
+    {
+      "timestamp": 1792557437.987133,
+      "source": "192.168.64.1",
+      "source_port": 60181,
+      "target": "10.64.0.11",
+      "destination_port": 25
+    },
+    {
+      "timestamp": 1792557439.357482,
+      "source": "192.168.64.1",
+      "source_port": 60182,
+      "target": "10.64.0.12",
+      "destination_port": 443
+    },
+    {
+      "timestamp": 1792557440.987988,
+      "source": "192.168.64.1",
+      "source_port": 60183,
+      "target": "10.64.0.13",
+      "destination_port": 80
+    },
+    {
+      "timestamp": 1792557440.988621,
+      "source": "192.168.64.1",
+      "source_port": 60184,
+      "target": "10.64.0.11",
+      "destination_port": 80
+    },
+    {
+      "timestamp": 1792557440.989047,
+      "source": "192.168.64.1",
+      "source_port": 60185,
+      "target": "10.64.0.12",
+      "destination_port": 80
+    },
+    {
+      "timestamp": 1792557441.553186,
+      "source": "192.168.64.1",
+      "source_port": 60186,
+      "target": "10.64.0.13",
+      "destination_port": 443
+    },
+    {
+      "timestamp": 1792557443.994307,
+      "source": "192.168.64.1",
+      "source_port": 60187,
+      "target": "10.64.0.11",
+      "destination_port": 443
+    },
+    {
+      "timestamp": 1792557443.995085,
+      "source": "192.168.64.1",
+      "source_port": 60188,
+      "target": "10.64.0.12",
+      "destination_port": 443
+    },
+    {
+      "timestamp": 1792557443.995605,
+      "source": "192.168.64.1",
+      "source_port": 60189,
+      "target": "10.64.0.13",
+      "destination_port": 443
+    },
+    {
+      "timestamp": 1792557444.616215,
+      "source": "192.168.64.1",
+      "source_port": 60190,
+      "target": "10.64.0.13",
+      "destination_port": 443
+    },
+    {
+      "timestamp": 1792557445.99446,
+      "source": "192.168.64.1",
+      "source_port": 60192,
+      "target": "10.64.0.12",
+      "destination_port": 443
+    },
+    {
+      "timestamp": 1792557446.999952,
+      "source": "192.168.64.1",
+      "source_port": 60193,
+      "target": "10.64.0.12",
+      "destination_port": 8080
+    },
+    {
+      "timestamp": 1792557447.000782,
+      "source": "192.168.64.1",
+      "source_port": 60194,
+      "target": "10.64.0.13",
+      "destination_port": 8080
+    },
+    {
+      "timestamp": 1792557447.001436,
+      "source": "192.168.64.1",
+      "source_port": 60195,
+      "target": "10.64.0.11",
+      "destination_port": 8080
+    }
+  ],
+  "findings": [
+    "Captured three-target scan sequence matches configured ports and approximately 3-second per-target spacing.",
+    "Packet-time scan evidence is earlier than Mac process metadata; no clock correction has been applied.",
+    "Exclusive ports provide packet attribution independent of model scores; concurrent benign SYNs can share other scanned ports.",
+    "Packet activity timing and process duration are different labeling policies and must not be silently substituted.",
+    "Generator start/end alignment remains unverified; no detection metrics computed during this inspection."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "network": "network_a",
+  "role": "training",
+  "run_id": "a-vm-training-001",
+  "controlled_lab_capture": true,
+  "capture_start": 1792603210.148713,
+  "capture_end": 1792604167.102043,
+  "pcap": "capture.sorted.pcap",
+  "pcap_sha256": "8dc58fc9c8ca03e45a36336785f75d78dd943d70f05357bcffdc781eee187f72",
+  "benign_only": false,
+  "scan_metadata": [
+    "../scan-1.json",
+    "../scan-2.json",
+    "../scan-3.json",
+    "../scan-4.json",
+    "../scan-5.json"
+  ]
+}

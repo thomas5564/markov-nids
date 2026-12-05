@@ -1,0 +1,145 @@
+{
+  "IS_SCAN": 0,
+  "config_sha256": "bab8e8aabdf9980b57722efca91d0711f868db45ee2b091c80c0386f962ec29c",
+  "connected": 559,
+  "duration_seconds": 600.0,
+  "events": 565,
+  "failed": 6,
+  "network": "network_b",
+  "outcome_mismatches": 0,
+  "profile": {
+    "avg_connection_duration_seconds": 71.14933192545713,
+    "closed_ports": [
+      23,
+      25
+    ],
+    "connection_rate_per_second": 1.0,
+    "num_clients": 1,
+    "port_distribution": {
+      "80": 0.13071895424836602,
+      "443": 0.869281045751634
+    },
+    "profile_name": "network_b",
+    "protocol_mix": {
+      "tcp": 1.0
+    },
+    "rejection_probability": 0.00784313725490196,
+    "seed": 2202,
+    "target_subnet": "10.64.0.0/24",
+    "window_port_pools": {
+      "busy": [
+        80,
+        443
+      ],
+      "normal": [
+        80,
+        443
+      ],
+      "quiet": [
+        80,
+        443
+      ]
+    },
+    "window_rate_multipliers": {
+      "busy": 1.8,
+      "normal": 1.0,
+      "quiet": 0.2
+    },
+    "window_state_probabilities": {
+      "busy": 0.25,
+      "normal": 0.5,
+      "quiet": 0.25
+    }
+  },
+  "rejection_probability": 0.00784313725490196,
+  "run_end_timestamp": 1792558362.2911072,
+  "run_start_timestamp": 1792557370.0,
+  "seed": 2202,
+  "window_port_pools": {
+    "busy": [
+      80,
+      443
+    ],
+    "normal": [
+      80,
+      443
+    ],
+    "quiet": [
+      80,
+      443
+    ]
+  },
+  "window_rate_multipliers": {
+    "busy": 1.8,
+    "normal": 1.0,
+    "quiet": 0.2
+  },
+  "window_seconds": 10.0,
+  "window_state_probabilities": {
+    "busy": 0.25,
+    "normal": 0.5,
+    "quiet": 0.25
+  },
+  "window_states": {
+    "0": "quiet",
+    "1": "normal",
+    "2": "normal",
+    "3": "busy",
+    "4": "busy",
+    "5": "normal",
+    "6": "busy",
+    "7": "busy",
+    "8": "quiet",
+    "9": "quiet",
+    "10": "normal",
+    "11": "quiet",
+    "12": "quiet",
+    "13": "normal",
+    "14": "busy",
+    "15": "normal",
+    "16": "busy",
+    "17": "quiet",
+    "18": "normal",
+    "19": "busy",
+    "20": "quiet",
+    "21": "quiet",
+    "22": "quiet",
+    "23": "normal",
+    "24": "busy",
+    "25": "normal",
+    "26": "normal",
+    "27": "quiet",
+    "28": "quiet",
+    "29": "normal",
+    "30": "normal",
+    "31": "quiet",
+    "32": "normal",
+    "33": "normal",
+    "34": "normal",
+    "35": "normal",
+    "36": "normal",
+    "37": "normal",
+    "38": "normal",
+    "39": "normal",
+    "40": "normal",
+    "41": "normal",
+    "42": "quiet",
+    "43": "normal",
+    "44": "busy",
+    "45": "quiet",
+    "46": "normal",
+    "47": "normal",
+    "48": "quiet",
+    "49": "busy",
+    "50": "busy",
+    "51": "quiet",
+    "52": "normal",
+    "53": "normal",
+    "54": "quiet",
+    "55": "normal",
+    "56": "quiet",
+    "57": "normal",
+    "58": "normal",
+    "59": "quiet"
+  }
+}

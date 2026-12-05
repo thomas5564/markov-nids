@@ -1,0 +1,19 @@
+{
+  "status": "exploratory",
+  "protocol": "Same as fresh-b-replication-001 except the Markov feature is A_t = SUM of the last 3 window scores (30 seconds, current window included), m_t = -ln P(s_t|s_{t-1}) from the original fixed benign-calibrated matrices. The first window of each run uses the ln 81 initialization value, not an observed transition. No division by the number of scores. B evaluation captures were already inspected.",
+  "base_plan": "experiments/plans/fresh-b-replication-001/plan.json",
+  "base_plan_sha256": "839d10c6336acf734c2c16bf15c005a032f1a291055c97979a1751dad1768c17",
+  "config_sha256": "a33e3cfae114bfd8e03d25ee7c5d9c9cb84dc58e9bd354f44e51efe69ef176c2",
+  "markov_artifacts": {
+    "network_a": "models/artifacts/a-vm-markov-001.json",
+    "network_b": "models/artifacts/b-vm-markov-001.json"
+  },
+  "a_training_manifest": "experiments/results/a-training-repair-001/a-training-packet-labels.json",
+  "fixed_artifact_sha256": {
+    "models/artifacts/a-vm-markov-001.json": "b8f5b1912dbf6f189144f3f2d32183abb8633eec89972fa91f423be143bcc81a",
+    "models/artifacts/b-vm-markov-001.json": "dbc517633405dde84d9db72d98ef8f4d1a8ebcc14b2f1060adc37d146c38c7be",
+    "experiments/results/a-training-repair-001/a-repaired-baseline.joblib": "0fb04f659aaf89c6c7fd3f5b3e2dddff8d4c3fc5397aa404320ca616ba9eb190",
+    "experiments/results/a-training-repair-001/a-training-packet-labels.json": "51cbdf80261d49d1dea219081e2284985e136453309a43b0e16d47fe124e3fa5"
+  },
+  "score_history_windows": 3
+}

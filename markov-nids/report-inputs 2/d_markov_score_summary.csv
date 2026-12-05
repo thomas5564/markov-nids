@@ -1,0 +1,4 @@
+capture,mean_score_B_model,mean_score_A_model,scan_mean_A,benign_mean_A,scan_mean_B,benign_mean_B,reference_predictions_reproduced
+1,2.2198,2.3542,3.272,2.1821,4.0028,1.8855,True
+2,2.4396,2.5,3.7735,2.231,4.498,2.0048,True
+3,2.2692,2.4091,3.3913,2.1603,3.9352,1.8471,True

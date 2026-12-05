@@ -1,0 +1,24 @@
+{
+  "status": "verified",
+  "run_id": "b-vm-calibration-001",
+  "rows": 102,
+  "positive_windows": 0,
+  "clock_samples": 2066,
+  "max_clock_error_seconds": 0.0012203713922644965,
+  "packet_count": 33478,
+  "backward_adjacent_pairs": 81,
+  "checks": [
+    "all imported source hashes match",
+    "stable sorting, extraction and labels independently reproduce byte-for-byte",
+    "empty scan schedule and benign-only labels",
+    "frozen config matches Network A"
+  ],
+  "manifest_sha256": "915f947c110807bf34e41b4113e256f732847ba4d17ad695e2d70e562b1e8d25",
+  "feature_totals": {
+    "connection_attempt_count": 661,
+    "distinct_destination_port_count": 101,
+    "completed_handshake_count": 657,
+    "rejected_attempt_count": 4
+  },
+  "note": "Original Ubuntu paths preserved and explicitly mapped to local files. Controlled benign acquisition declaration; no classifier-based label inference."
+}

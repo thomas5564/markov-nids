@@ -1,0 +1,25 @@
+{
+  "run_id": "b-calibration-002",
+  "selected_windows": 60,
+  "excluded_windows": 180,
+  "feature_totals": {
+    "connection_attempt_count": 532,
+    "completed_handshake_count": 529,
+    "rejected_attempt_count": 3
+  },
+  "unique_states": 5,
+  "possible_states": 81,
+  "transitions": 59,
+  "unique_transition_pairs": 15,
+  "state_counts": {
+    "(0, 0, 0, 0)": 4,
+    "(1, 1, 1, 0)": 2,
+    "(2, 1, 2, 0)": 12,
+    "(2, 2, 2, 0)": 39,
+    "(2, 2, 2, 1)": 3
+  },
+  "calibration_manifest_sha256": "f6c7d9f74586aab1442332a348627163d65b4086500fb6db833f0f0cd34d8e34",
+  "model_sha256": "9c98c5168b6393410e306a05d64f9171636502598d2201020084f81f66e25b6f",
+  "status": "Initial scaled-B calibration, not a sufficiency or detection-performance claim.",
+  "a_artifacts_unchanged": true
+}

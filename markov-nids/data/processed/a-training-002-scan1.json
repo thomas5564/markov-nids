@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "lab_scan",
+  "scan_id": "baf75744-4f65-4f28-8c3b-bcc8fe877c4e",
+  "run_id": "a-training-002",
+  "network": "network_a",
+  "IS_SCAN": 1,
+  "status": "completed",
+  "config_sha256": "c666732549e97cde6d156c6e28d64bb0b93b3beafc6d483430aee94dafe2ea48",
+  "command": [
+    "nmap",
+    "-sT",
+    "-Pn",
+    "-n",
+    "-r",
+    "--max-parallelism",
+    "1",
+    "--max-retries",
+    "0",
+    "--scan-delay",
+    "100ms",
+    "-p",
+    "1-1024,8080",
+    "10.64.0.11",
+    "10.64.0.12",
+    "10.64.0.13"
+  ],
+  "settings": {
+    "ports": "1-1024,8080",
+    "delay_milliseconds": 100,
+    "max_retries": 0,
+    "timeout_seconds": 900
+  },
+  "targets": [
+    "10.64.0.11",
+    "10.64.0.12",
+    "10.64.0.13"
+  ],
+  "start_timestamp": 1792550862.349291,
+  "end_timestamp": 1792550968.489303,
+  "returncode": 0,
+  "stdout": "Starting Nmap 7.991 ( https://nmap.org ) at 2026-10-20 22:47 -0400\nNmap scan report for 10.64.0.11\nHost is up (0.00029s latency).\nNot shown: 1019 closed tcp ports (conn-refused)\nPORT     STATE SERVICE\n21/tcp   open  ftp\n22/tcp   open  ssh\n53/tcp   open  domain\n80/tcp   open  http\n443/tcp  open  https\n8080/tcp open  http-proxy\n\nNmap scan report for 10.64.0.12\nHost is up (0.00026s latency).\nNot shown: 1019 closed tcp ports (conn-refused)\nPORT     STATE SERVICE\n21/tcp   open  ftp\n22/tcp   open  ssh\n53/tcp   open  domain\n80/tcp   open  http\n443/tcp  open  https\n8080/tcp open  http-proxy\n\nNmap scan report for 10.64.0.13\nHost is up (0.00025s latency).\nNot shown: 1019 closed tcp ports (conn-refused)\nPORT     STATE SERVICE\n21/tcp   open  ftp\n22/tcp   open  ssh\n53/tcp   open  domain\n80/tcp   open  http\n443/tcp  open  https\n8080/tcp open  http-proxy\n\nNmap done: 3 IP addresses (3 hosts up) scanned in 106.12 seconds\n",
+  "stderr": "Warning: --min-parallelism and --max-parallelism are ignored with --scan-delay.\n"
+}

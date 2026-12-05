@@ -1,0 +1,51 @@
+{
+  "IS_SCAN": 0,
+  "connected": 741,
+  "duration_seconds": 60.0,
+  "events": 767,
+  "failed": 26,
+  "network": "network_a",
+  "outcome_mismatches": 0,
+  "rejection_probability": 0.03,
+  "run_end_timestamp": 1791328877.072292,
+  "run_start_timestamp": 1791328740.0,
+  "seed": 101,
+  "window_port_pools": {
+    "busy": [
+      21,
+      22,
+      80,
+      443,
+      8080
+    ],
+    "normal": [
+      22,
+      80,
+      443
+    ],
+    "quiet": [
+      80,
+      443
+    ]
+  },
+  "window_rate_multipliers": {
+    "busy": 1.65,
+    "normal": 1.0,
+    "quiet": 0.45
+  },
+  "window_seconds": 10.0,
+  "window_state_probabilities": {
+    "busy": 0.25,
+    "normal": 0.5,
+    "quiet": 0.25
+  },
+  "window_states": {
+    "0": "normal",
+    "1": "normal",
+    "2": "normal",
+    "3": "busy",
+    "4": "normal",
+    "5": "normal",
+    "6": "normal"
+  }
+}

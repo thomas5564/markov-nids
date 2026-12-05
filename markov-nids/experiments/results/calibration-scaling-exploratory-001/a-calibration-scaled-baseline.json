@@ -1,0 +1,84 @@
+{
+  "variant": "baseline",
+  "settings": {
+    "hidden_layer_sizes": [
+      32,
+      16
+    ],
+    "activation": "relu",
+    "epochs": 2000,
+    "batch_size": 32,
+    "learning_rate": 0.01,
+    "alpha": 0.0001,
+    "seed": 631,
+    "threshold": 0.5,
+    "adaptation_fractions": [
+      0.0,
+      0.01,
+      0.05,
+      0.1,
+      0.25
+    ],
+    "finetune_epochs": 5,
+    "finetune_learning_rate_multiplier": 0.1
+  },
+  "training_rows": 94,
+  "training_metrics": {
+    "f1": 0.8,
+    "precision": 1.0,
+    "recall": 0.6666666666666666
+  },
+  "count_scaling": {
+    "network_a": {
+      "network": "network_a",
+      "features": [
+        "connection_attempt_count",
+        "distinct_destination_port_count",
+        "completed_handshake_count",
+        "rejected_attempt_count"
+      ],
+      "mean": [
+        34.92307692307692,
+        1.8717948717948718,
+        34.705128205128204,
+        0.21794871794871795
+      ],
+      "sd": [
+        42.219745420277675,
+        1.3714952943914183,
+        42.007663822871166,
+        0.5225047146747396
+      ],
+      "calibration_run_ids": [
+        "a-vm-calibration-001"
+      ],
+      "calibration_sha256": "075a90cbd0491dfed954bd3652ce0e92758c7f38a16329080d5488f128771c9d"
+    },
+    "network_b": {
+      "network": "network_b",
+      "features": [
+        "connection_attempt_count",
+        "distinct_destination_port_count",
+        "completed_handshake_count",
+        "rejected_attempt_count"
+      ],
+      "mean": [
+        6.480392156862745,
+        0.9901960784313726,
+        6.4411764705882355,
+        0.0392156862745098
+      ],
+      "sd": [
+        7.772160463962736,
+        0.9851355837731147,
+        7.7200700106189615,
+        0.1941077438551308
+      ],
+      "calibration_run_ids": [
+        "b-vm-calibration-001"
+      ],
+      "calibration_sha256": "e3583e2c358f124bf71d9be62991d077b2b5eab9ce3d28fc1a34509e40d6383d"
+    }
+  },
+  "training_manifest_sha256": "51cbdf80261d49d1dea219081e2284985e136453309a43b0e16d47fe124e3fa5"
+}

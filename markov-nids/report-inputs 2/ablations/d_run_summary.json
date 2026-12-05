@@ -1,0 +1,97 @@
+{
+  "D2_score_summary": [
+    {
+      "capture": 1,
+      "mean_score_B_model": 2.2198,
+      "mean_score_A_model": 2.3542,
+      "scan_mean_A": 3.272,
+      "benign_mean_A": 2.1821,
+      "scan_mean_B": 4.0028,
+      "benign_mean_B": 1.8855,
+      "reference_predictions_reproduced": true
+    },
+    {
+      "capture": 2,
+      "mean_score_B_model": 2.4396,
+      "mean_score_A_model": 2.5,
+      "scan_mean_A": 3.7735,
+      "benign_mean_A": 2.231,
+      "scan_mean_B": 4.498,
+      "benign_mean_B": 2.0048,
+      "reference_predictions_reproduced": true
+    },
+    {
+      "capture": 3,
+      "mean_score_B_model": 2.2692,
+      "mean_score_A_model": 2.4091,
+      "scan_mean_A": 3.3913,
+      "benign_mean_A": 2.1603,
+      "scan_mean_B": 3.9352,
+      "benign_mean_B": 1.8471,
+      "reference_predictions_reproduced": true
+    }
+  ],
+  "D3_subsets": {
+    "balanced:0.01": {
+      "rows": 2,
+      "scan": 1
+    },
+    "balanced:0.05": {
+      "rows": 12,
+      "scan": 6
+    },
+    "balanced:0.1": {
+      "rows": 24,
+      "scan": 12
+    },
+    "balanced:0.25": {
+      "rows": 61,
+      "scan": 30
+    },
+    "contiguous_balanced:0.01": {
+      "rows": 2,
+      "scan": 1
+    },
+    "contiguous_balanced:0.05": {
+      "rows": 12,
+      "scan": 6
+    },
+    "contiguous_balanced:0.1": {
+      "rows": 24,
+      "scan": 12
+    },
+    "contiguous_balanced:0.25": {
+      "rows": 61,
+      "scan": 30
+    }
+  },
+  "timings_seconds": {
+    "D1": 1.2,
+    "D2": 0.0,
+    "D3": 14.0
+  },
+  "frozen_hashes_unchanged": true,
+  "settings": {
+    "hidden_layer_sizes": [
+      32,
+      16
+    ],
+    "activation": "relu",
+    "epochs": 2000,
+    "batch_size": 32,
+    "learning_rate": 0.01,
+    "alpha": 0.0001,
+    "seed": 631,
+    "threshold": 0.5,
+    "adaptation_fractions": [
+      0.0,
+      0.01,
+      0.05,
+      0.1,
+      0.25
+    ],
+    "finetune_epochs": 5,
+    "finetune_learning_rate_multiplier": 0.1
+  },
+  "sd_floor": 1.0
+}

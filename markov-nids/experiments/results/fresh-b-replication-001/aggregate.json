@@ -1,0 +1,194 @@
+{
+  "secondary_pooled_metrics": {
+    "baseline": {
+      "TP": 26,
+      "FP": 2,
+      "TN": 224,
+      "FN": 23,
+      "f1": 0.6753246753246753,
+      "precision": 0.9285714285714286,
+      "recall": 0.5306122448979592,
+      "mean_capture_f1": 0.6704647676161919
+    },
+    "enhanced": {
+      "TP": 38,
+      "FP": 4,
+      "TN": 222,
+      "FN": 11,
+      "f1": 0.8351648351648352,
+      "precision": 0.9047619047619048,
+      "recall": 0.7755102040816326,
+      "mean_capture_f1": 0.8336219336219336
+    }
+  },
+  "prediction_changes": [
+    {
+      "evaluation": 1,
+      "variant": "baseline",
+      "percent": 1,
+      "changed_predictions": 0,
+      "max_probability_change": 0.014518448647759863
+    },
+    {
+      "evaluation": 1,
+      "variant": "baseline",
+      "percent": 5,
+      "changed_predictions": 0,
+      "max_probability_change": 0.004334381074353411
+    },
+    {
+      "evaluation": 1,
+      "variant": "baseline",
+      "percent": 10,
+      "changed_predictions": 0,
+      "max_probability_change": 0.0047227551270120904
+    },
+    {
+      "evaluation": 1,
+      "variant": "baseline",
+      "percent": 25,
+      "changed_predictions": 0,
+      "max_probability_change": 0.004836388235146316
+    },
+    {
+      "evaluation": 1,
+      "variant": "enhanced",
+      "percent": 1,
+      "changed_predictions": 0,
+      "max_probability_change": 0.0070059241914129655
+    },
+    {
+      "evaluation": 1,
+      "variant": "enhanced",
+      "percent": 5,
+      "changed_predictions": 0,
+      "max_probability_change": 0.003023759744853749
+    },
+    {
+      "evaluation": 1,
+      "variant": "enhanced",
+      "percent": 10,
+      "changed_predictions": 0,
+      "max_probability_change": 0.0021106740086956344
+    },
+    {
+      "evaluation": 1,
+      "variant": "enhanced",
+      "percent": 25,
+      "changed_predictions": 0,
+      "max_probability_change": 0.00448869311049771
+    },
+    {
+      "evaluation": 2,
+      "variant": "baseline",
+      "percent": 1,
+      "changed_predictions": 0,
+      "max_probability_change": 0.014518448647759863
+    },
+    {
+      "evaluation": 2,
+      "variant": "baseline",
+      "percent": 5,
+      "changed_predictions": 0,
+      "max_probability_change": 0.004271729055782492
+    },
+    {
+      "evaluation": 2,
+      "variant": "baseline",
+      "percent": 10,
+      "changed_predictions": 0,
+      "max_probability_change": 0.0047227551270120904
+    },
+    {
+      "evaluation": 2,
+      "variant": "baseline",
+      "percent": 25,
+      "changed_predictions": 0,
+      "max_probability_change": 0.0048270927558751175
+    },
+    {
+      "evaluation": 2,
+      "variant": "enhanced",
+      "percent": 1,
+      "changed_predictions": 0,
+      "max_probability_change": 0.004703448159750767
+    },
+    {
+      "evaluation": 2,
+      "variant": "enhanced",
+      "percent": 5,
+      "changed_predictions": 0,
+      "max_probability_change": 0.0025269794105255983
+    },
+    {
+      "evaluation": 2,
+      "variant": "enhanced",
+      "percent": 10,
+      "changed_predictions": 0,
+      "max_probability_change": 0.0013833768646201172
+    },
+    {
+      "evaluation": 2,
+      "variant": "enhanced",
+      "percent": 25,
+      "changed_predictions": 0,
+      "max_probability_change": 0.002513191398512471
+    },
+    {
+      "evaluation": 3,
+      "variant": "baseline",
+      "percent": 1,
+      "changed_predictions": 0,
+      "max_probability_change": 0.014392072222537577
+    },
+    {
+      "evaluation": 3,
+      "variant": "baseline",
+      "percent": 5,
+      "changed_predictions": 0,
+      "max_probability_change": 0.004273864212043066
+    },
+    {
+      "evaluation": 3,
+      "variant": "baseline",
+      "percent": 10,
+      "changed_predictions": 0,
+      "max_probability_change": 0.004657686076269041
+    },
+    {
+      "evaluation": 3,
+      "variant": "baseline",
+      "percent": 25,
+      "changed_predictions": 0,
+      "max_probability_change": 0.004783493881359735
+    },
+    {
+      "evaluation": 3,
+      "variant": "enhanced",
+      "percent": 1,
+      "changed_predictions": 0,
+      "max_probability_change": 0.004868196883821896
+    },
+    {
+      "evaluation": 3,
+      "variant": "enhanced",
+      "percent": 5,
+      "changed_predictions": 0,
+      "max_probability_change": 0.001855747656369755
+    },
+    {
+      "evaluation": 3,
+      "variant": "enhanced",
+      "percent": 10,
+      "changed_predictions": 0,
+      "max_probability_change": 0.0013604947522151967
+    },
+    {
+      "evaluation": 3,
+      "variant": "enhanced",
+      "percent": 25,
+      "changed_predictions": 0,
+      "max_probability_change": 0.0026904605848876995
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-10-21T05:24:34.849374+00:00",
+  "variant": "baseline",
+  "features": [
+    "connection_attempt_count",
+    "distinct_destination_port_count",
+    "completed_handshake_count",
+    "rejected_attempt_count"
+  ],
+  "settings": {
+    "hidden_layer_sizes": [
+      32,
+      16
+    ],
+    "activation": "relu",
+    "epochs": 50,
+    "batch_size": 32,
+    "learning_rate": 0.01,
+    "alpha": 0.0001,
+    "seed": 631,
+    "threshold": 0.5,
+    "adaptation_fractions": [
+      0.0,
+      0.01,
+      0.05,
+      0.1,
+      0.25
+    ],
+    "finetune_epochs": 5,
+    "finetune_learning_rate_multiplier": 0.1
+  },
+  "training_dataset": {
+    "network": "network_a",
+    "role": "training",
+    "run_ids": [
+      "a-lowintensity-training-001"
+    ],
+    "csv": "a-lowintensity-training-001-enhanced.csv",
+    "sha256": "d7d53f8fd0a26eda441f9539bea78b995e372dd983d20fd20ecfa65e55a76901",
+    "pcap": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/a-lowintensity-training-001.pcap",
+    "pcap_sha256": "236e7a125b114503cf68bd49e6c239ee940d920319c68de9d7c4c793e145d87f",
+    "source_windows": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/a-lowintensity-training-001-windows.csv",
+    "source_windows_sha256": "ca8a8479e5ca4108142bfa2e95e1c194e0accc5979f12f4db0821e83a3fa40e1",
+    "packet_audit": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/a-lowintensity-training-001-pcap-audit.json",
+    "packet_audit_sha256": "486a145cea0bcc4512a10cb1bb0c3824a4ed568c5845744e13834541555738ad",
+    "scan_metadata": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/a-lowintensity-training-001-scan1.json",
+    "scan_metadata_sha256": "94eafc71ea70457575069af4a38bf01bbd7087a7c42630bd093993a97bd6b71d",
+    "generator_metadata": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/network_a-benign-run-1792559100-1792559903094344000.json",
+    "generator_metadata_sha256": "44cedb39baa027ca2ef785f8ecda240afc30c1cb3af7234509b52121bf6ab6ab",
+    "config_sha256": "bab8e8aabdf9980b57722efca91d0711f868db45ee2b091c80c0386f962ec29c",
+    "label_policy": "Half-open overlap with independently packet-anchored scan interval; include final SYN with 1 microsecond extension.",
+    "packet_scan_interval": [
+      1792559130.976188,
+      1792559152.0150568
+    ],
+    "selected_interval": [
+      1792559110.0,
+      1792559700.0
+    ],
+    "excluded_windows": 15,
+    "created_at_utc": "2026-10-21T05:24:34.816021+00:00",
+    "limitations": [
+      "Single scan and only three correlated positive windows.",
+      "Packet-time labels differ from process-time labels; no global clock correction applied.",
+      "PCAP anchors identify sequence but do not disambiguate every concurrent connection.",
+      "Exploratory follow-up chosen after earlier B results; fresh evaluation data needed for confirmatory claims."
+    ],
+    "source_manifest": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/a-lowintensity-training-001.json",
+    "source_manifest_sha256": "20eacb5e08fdc1f736b8e25e99a57c6584bac7f2d738c2bf114f2aabcecf88fe",
+    "markov_calibration_manifest": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/a-calibration-001.json",
+    "markov_artifact": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/models/artifacts/a-markov-calibration-001.json",
+    "markov_artifact_sha256": "87c6dc768221dd7cbbec89c529b3ae98877aa581aa919d0c9edc075bb8ad16dd",
+    "first_window_policy": "uniform"
+  },
+  "training_rows": 59,
+  "class_counts": {
+    "0": 56,
+    "1": 3
+  },
+  "config_sha256": "bab8e8aabdf9980b57722efca91d0711f868db45ee2b091c80c0386f962ec29c",
+  "config": {
+    "reference": {
+      "target_subnet": null,
+      "datasets": {
+        "network_a": "CICIDS2017 Monday",
+        "network_b": "CTU-IDSEVAL-6 benign user traffic"
+      },
+      "generator_overrides": {
+        "network_b": {
+          "connection_rate_per_second": 1.0,
+          "window_state_probabilities": {
+            "quiet": 0.25,
+            "normal": 0.5,
+            "busy": 0.25
+          },
+          "window_rate_multipliers": {
+            "quiet": 0.2,
+            "normal": 1.0,
+            "busy": 1.8
+          }
+        }
+      }
+    },
+    "network": {
+      "client_address": "10.63.0.2/24",
+      "gateway_client_address": "10.63.0.1/24",
+      "gateway_protected_address": "10.64.0.1/24",
+      "server_addresses": [
+        "10.64.0.11/24",
+        "10.64.0.12/24",
+        "10.64.0.13/24"
+      ],
+      "mac_client_subnet": "192.168.64.0/24",
+      "network_a_uplink_root_address": "169.254.63.1/30",
+      "network_a_uplink_gateway_address": "169.254.63.2/30",
+      "network_b_uplink_root_address": "169.254.63.5/30",
+      "network_b_uplink_gateway_address": "169.254.63.6/30",
+      "server_ports": [
+        21,
+        22,
+        80,
+        443,
+        8080
+      ],
+      "closed_server_ports": [
+        23,
+        25
+      ],
+      "connect_timeout_seconds": 3
+    },
+    "capture": {
+      "interface": "uplink0",
+      "window_seconds": 10,
+      "flow_timeout_seconds": 120
+    },
+    "traffic": {
+      "status_interval_seconds": 10,
+      "max_concurrent_connections": 256,
+      "metadata_directory": "data/processed",
+      "profiles": {
+        "network_a": {
+          "profile_name": "network_a",
+          "num_clients": 1,
+          "connection_rate_per_second": 4.539558256023195,
+          "avg_connection_duration_seconds": 40.05395571967146,
+          "rejection_probability": 0.007175043851690558,
+          "window_state_probabilities": {
+            "quiet": 0.34397528321318227,
+            "normal": 0.325437693099897,
+            "busy": 0.3305870236869207
+          },
+          "window_rate_multipliers": {
+            "quiet": 0.09733262232962737,
+            "normal": 0.5644288752076637,
+            "busy": 2.368010528275024
+          },
+          "window_port_pools": {
+            "quiet": [
+              21,
+              22,
+              80,
+              443,
+              8080
+            ],
+            "normal": [
+              21,
+              22,
+              80,
+              443,
+              8080
+            ],
+            "busy": [
+              21,
+              22,
+              80,
+              443,
+              8080
+            ]
+          },
+          "port_distribution": {
+            "21": 0.0035322364674557124,
+            "22": 0.008111061517861265,
+            "80": 0.2625244332261093,
+            "443": 0.7252858879842397,
+            "8080": 0.0005463808043341081
+          },
+          "protocol_mix": {
+            "tcp": 1.0
+          },
+          "target_subnet": "10.64.0.0/24",
+          "seed": 101
+        },
+        "network_b": {
+          "profile_name": "network_b",
+          "num_clients": 1,
+          "connection_rate_per_second": 1.0,
+          "avg_connection_duration_seconds": 71.14933192545713,
+          "rejection_probability": 0.00784313725490196,
+          "window_state_probabilities": {
+            "quiet": 0.25,
+            "normal": 0.5,
+            "busy": 0.25
+          },
+          "window_rate_multipliers": {
+            "quiet": 0.2,
+            "normal": 1.0,
+            "busy": 1.8
+          },
+          "window_port_pools": {
+            "quiet": [
+              80,
+              443
+            ],
+            "normal": [
+              80,
+              443
+            ],
+            "busy": [
+              80,
+              443
+            ]
+          },
+          "port_distribution": {
+            "80": 0.13071895424836602,
+            "443": 0.869281045751634
+          },
+          "protocol_mix": {
+            "tcp": 1.0
+          },
+          "target_subnet": "10.64.0.0/24",
+          "seed": 202
+        }
+      }
+    },
+    "classifier": {
+      "hidden_layer_sizes": [
+        32,
+        16
+      ],
+      "activation": "relu",
+      "epochs": 50,
+      "batch_size": 32,
+      "learning_rate": 0.01,
+      "alpha": 0.0001,
+      "seed": 631,
+      "threshold": 0.5,
+      "adaptation_fractions": [
+        0.0,
+        0.01,
+        0.05,
+        0.1,
+        0.25
+      ],
+      "finetune_epochs": 5,
+      "finetune_learning_rate_multiplier": 0.1
+    },
+    "markov": {
+      "alpha": 1.0,
+      "first_window_policy": "uniform"
+    },
+    "scan": {
+      "ports": "1-1024,8080",
+      "delay_milliseconds": 100,
+      "max_retries": 0,
+      "timeout_seconds": 900
+    },
+    "scan_profiles": {
+      "low_intensity": {
+        "ports": "21-25,80,443,8080",
+        "delay_milliseconds": 3000,
+        "max_retries": 0,
+        "timeout_seconds": 300
+      }
+    }
+  },
+  "manifest_sha256": "fd08faed4445a5782478fd34391370db4bb123f4dc9a205ecbf7c695a599e70f",
+  "versions": {
+    "python": "3.14.7",
+    "numpy": "2.5.4",
+    "sklearn": "1.9.1"
+  },
+  "loss_history": [
+    1.0523438481688194,
+    1.0273651562847783,
+    1.004233377090159,
+    0.9825718990414716,
+    0.9625362853025811,
+    0.9438599103475349,
+    0.9264508866921388,
+    0.9099781703238662,
+    0.894248793520338,
+    0.8790636825163188,
+    0.864562204553512,
+    0.8506858639206312,
+    0.8373110717589369,
+    0.8242918293919479,
+    0.8117973534219316,
+    0.799713872875322,
+    0.7882591837492886,
+    0.7772656659949134,
+    0.7665733737022917,
+    0.7561917895609896,
+    0.7461138941411812,
+    0.7363410402989276,
+    0.726890223095451,
+    0.717743040571965,
+    0.7088104665697614,
+    0.7001459323816447,
+    0.6917078133729878,
+    0.683504490929597,
+    0.6755323737107995,
+    0.667727509290094,
+    0.6601258960172446,
+    0.6526842752626807,
+    0.6454029265403289,
+    0.6383012324471056,
+    0.631306833659356,
+    0.6244002564354599,
+    0.617632696404925,
+    0.6109542534369,
+    0.6043563328240797,
+    0.5978236681826382,
+    0.5913108638375661,
+    0.584749517126458,
+    0.5782613960844832,
+    0.5718272559289391,
+    0.5654730047876909,
+    0.5592130428168612,
+    0.552991319390738,
+    0.5468311528554198,
+    0.540736856337144,
+    0.5346589169435444
+  ],
+  "training_metrics": {
+    "f1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0
+  },
+  "metrics_note": "Training fit diagnostics only; these are not held-out performance results."
+}

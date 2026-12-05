@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "run_id": "b-vm-adaptation-001",
+  "dataset_sha256": "cf1d575f8b25a16e8b4a96aced2d1aa6b7329d36926ac49923875c43f600831b",
+  "ordering": {
+    "packet_count": 27938,
+    "backward_adjacent_pairs": 57,
+    "policy": "Stable timestamp sort; original record bytes and timestamp precision preserved",
+    "original_pcap_sha256": "89b96f7355429ece46381713aaa1a8ab6731a94c16b55546234594532a60f257",
+    "sorted_pcap_sha256": "5877dc2fb74aca3079916900a9d0df1c5da60f9e8cb27087f1d985652de204e8"
+  }
+}

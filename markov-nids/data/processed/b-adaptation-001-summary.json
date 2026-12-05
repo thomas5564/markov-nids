@@ -1,0 +1,133 @@
+{
+  "run_id": "b-adaptation-001",
+  "status": "provisional_prepared_not_finetuned",
+  "source_rows": 334,
+  "selected_rows": 129,
+  "excluded_rows": 205,
+  "class_counts": {
+    "benign": 116,
+    "scan": 13
+  },
+  "scan_count": 4,
+  "clock_evidence": [
+    {
+      "scan_id": "382c773a-2242-4c2e-8697-2cb4fae6638a",
+      "mac_process_start": 1792595895.0404701,
+      "packet_first_scan_syn": 1792566025.312921,
+      "mac_minus_packet_start": 29869.72754907608
+    },
+    {
+      "scan_id": "90cfc51e-1137-49bc-8ef5-d6133a437efb",
+      "mac_process_start": 1792596159.794445,
+      "packet_first_scan_syn": 1792566312.115205,
+      "mac_minus_packet_start": 29847.679239988327
+    },
+    {
+      "scan_id": "98797724-37f4-44e8-aaed-9f3fded3aaa4",
+      "mac_process_start": 1792596424.408601,
+      "packet_first_scan_syn": 1792566598.781508,
+      "mac_minus_packet_start": 29825.627093076706
+    },
+    {
+      "scan_id": "21f6be52-0e0a-4c96-97b1-a25fb7d6a29d",
+      "mac_process_start": 1792596689.0177321,
+      "packet_first_scan_syn": 1792566885.439945,
+      "mac_minus_packet_start": 29803.577787160873
+    }
+  ],
+  "subsets": [
+    {
+      "fraction": 0.0,
+      "rows": 0,
+      "positive_rows": 0,
+      "indices": []
+    },
+    {
+      "fraction": 0.01,
+      "rows": 1,
+      "positive_rows": 0,
+      "indices": [
+        0
+      ]
+    },
+    {
+      "fraction": 0.05,
+      "rows": 6,
+      "positive_rows": 1,
+      "indices": [
+        0,
+        37,
+        90,
+        125,
+        6,
+        106
+      ]
+    },
+    {
+      "fraction": 0.1,
+      "rows": 12,
+      "positive_rows": 4,
+      "indices": [
+        0,
+        37,
+        90,
+        125,
+        6,
+        106,
+        38,
+        8,
+        67,
+        107,
+        23,
+        124
+      ]
+    },
+    {
+      "fraction": 0.25,
+      "rows": 32,
+      "positive_rows": 5,
+      "indices": [
+        0,
+        37,
+        90,
+        125,
+        6,
+        106,
+        38,
+        8,
+        67,
+        107,
+        23,
+        124,
+        70,
+        108,
+        13,
+        111,
+        41,
+        92,
+        42,
+        12,
+        11,
+        54,
+        58,
+        119,
+        66,
+        62,
+        40,
+        122,
+        120,
+        75,
+        64,
+        29
+      ]
+    }
+  ],
+  "dataset_sha256": "2fa8511a84c1fbe88c28d41888458a0265df24ff84b2f00bf4998c2842b9f01b",
+  "limitations": [
+    "Provisional exploratory dataset: large and changing Mac/VM clock discrepancy; not suitable for confirmatory timing claims.",
+    "Labels use packet-time scan-exclusive port sequence, not Mac process intervals; no clock correction applied.",
+    "Selection uses first full captured window through last observed attempt window; differs from generation-time selection because clocks are not aligned.",
+    "Four scans and 13 correlated positive windows; tiny fractions can contain no positive labels.",
+    "Clock rate stability is not established; nominal packet-time 10-second windows may not equal wall-clock 10 seconds."
+  ]
+}

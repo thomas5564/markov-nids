@@ -1,0 +1,131 @@
+{
+  "run_id": "a-vm-training-001",
+  "status": "verified_recovered_collection",
+  "rows": 94,
+  "positive_windows": 20,
+  "negative_windows": 74,
+  "scans": 5,
+  "packet_count": 79406,
+  "sorted_out_of_order_pairs": 218,
+  "max_wall_vs_raw_clock_error_seconds": 0.0016041252674767748,
+  "clock_samples": 1918,
+  "clock_elapsed_wall": 963.3328201770782,
+  "clock_elapsed_raw": 963.3312167099975,
+  "packet_bounds": [
+    1792603210.148713,
+    1792604167.102042
+  ],
+  "feature_totals": {
+    "connection_attempt_count": 2537,
+    "completed_handshake_count": 2469,
+    "rejected_attempt_count": 68
+  },
+  "port24_anchors_by_scan": [
+    [
+      {
+        "timestamp": 1792603249.283226,
+        "source": "10.63.0.2",
+        "target": "10.64.0.11"
+      },
+      {
+        "timestamp": 1792603249.283412,
+        "source": "10.63.0.2",
+        "target": "10.64.0.12"
+      },
+      {
+        "timestamp": 1792603249.283625,
+        "source": "10.63.0.2",
+        "target": "10.64.0.13"
+      }
+    ],
+    [
+      {
+        "timestamp": 1792603369.521662,
+        "source": "10.63.0.2",
+        "target": "10.64.0.11"
+      },
+      {
+        "timestamp": 1792603369.521851,
+        "source": "10.63.0.2",
+        "target": "10.64.0.12"
+      },
+      {
+        "timestamp": 1792603369.521941,
+        "source": "10.63.0.2",
+        "target": "10.64.0.13"
+      }
+    ],
+    [
+      {
+        "timestamp": 1792603489.412595,
+        "source": "10.63.0.2",
+        "target": "10.64.0.11"
+      },
+      {
+        "timestamp": 1792603489.412737,
+        "source": "10.63.0.2",
+        "target": "10.64.0.12"
+      },
+      {
+        "timestamp": 1792603489.412822,
+        "source": "10.63.0.2",
+        "target": "10.64.0.13"
+      }
+    ],
+    [
+      {
+        "timestamp": 1792603609.376822,
+        "source": "10.63.0.2",
+        "target": "10.64.0.11"
+      },
+      {
+        "timestamp": 1792603609.376974,
+        "source": "10.63.0.2",
+        "target": "10.64.0.12"
+      },
+      {
+        "timestamp": 1792603609.377056,
+        "source": "10.63.0.2",
+        "target": "10.64.0.13"
+      }
+    ],
+    [
+      {
+        "timestamp": 1792603729.114871,
+        "source": "10.63.0.2",
+        "target": "10.64.0.11"
+      },
+      {
+        "timestamp": 1792603729.115027,
+        "source": "10.63.0.2",
+        "target": "10.64.0.12"
+      },
+      {
+        "timestamp": 1792603729.115122,
+        "source": "10.63.0.2",
+        "target": "10.64.0.13"
+      }
+    ]
+  ],
+  "checks": [
+    "All copied source and artifact hashes match",
+    "Stable sorted PCAP preserves every original packet record byte and timestamp",
+    "Offline feature replay matches imported windows",
+    "All 15 port-24 SYNs fall inside the correct same-clock scan intervals",
+    "Labels reproduced byte-for-byte",
+    "Source clock log passes tolerance"
+  ],
+  "acquisition_status": "failed",
+  "acquisition_failure_reason": "ValueError: Packets must be supplied in nondecreasing timestamp order",
+  "recovery_finalization_status": "completed",
+  "training_performed": false,
+  "limitations": [
+    "One capture; five scans are not independent capture-level replications.",
+    "Full captured interval includes generation and session drain/idle tail.",
+    "New VM-only traffic path: collect separate calibration and evaluation captures consistently before treating this as a new matched study."
+  ],
+  "hashes": {
+    "dataset_sha256": "5805855db87ba84623fbf86b361e95200550475dce548221e1a85cc7c86fe79e",
+    "clock_sha256": "ca8397efdfe0ed7142ef8be6c26b4f7b7bdc961b2ca5f3cf0c5ba653cf362b12"
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "run_id": "b-balanced-adaptation-002",
+    "role": "adaptation",
+    "rows": 246,
+    "positives": 105,
+    "scans": 35,
+    "max_clock_drift_seconds": 0.0017061658627426368,
+    "manifest_sha256": "9a81c2ff5ee213406ab581014843df2d4bdae35eb25b74c962f13ce86176d751",
+    "config_sha256": "0c7f1250386083b4be38af9635e65f29d9d4b9e5a255e00780db5f2d10d8c7a4"
+  },
+  {
+    "run_id": "b-fresh-evaluation-001",
+    "role": "evaluation",
+    "rows": 95,
+    "positives": 15,
+    "scans": 5,
+    "max_clock_drift_seconds": 0.0024438525797449984,
+    "manifest_sha256": "748300590236ea44bce8e159d846d515eb2d1ef1209ab73ef905a2ea2feddcda",
+    "config_sha256": "0c7f1250386083b4be38af9635e65f29d9d4b9e5a255e00780db5f2d10d8c7a4"
+  },
+  {
+    "run_id": "b-fresh-evaluation-002",
+    "role": "evaluation",
+    "rows": 86,
+    "positives": 15,
+    "scans": 5,
+    "max_clock_drift_seconds": 0.00043796457975986414,
+    "manifest_sha256": "4b01733bff1832aa60d2b821e88203916740c78fee91cbad0826dae973422a58",
+    "config_sha256": "0c7f1250386083b4be38af9635e65f29d9d4b9e5a255e00780db5f2d10d8c7a4"
+  },
+  {
+    "run_id": "b-fresh-evaluation-003",
+    "role": "evaluation",
+    "rows": 94,
+    "positives": 19,
+    "scans": 5,
+    "max_clock_drift_seconds": 0.0003012214583577588,
+    "manifest_sha256": "bced5a7313bdec5026187fc7ff456edb05dce16d55158fcdc0b9104d65c3668c",
+    "config_sha256": "0c7f1250386083b4be38af9635e65f29d9d4b9e5a255e00780db5f2d10d8c7a4"
+  }
+]

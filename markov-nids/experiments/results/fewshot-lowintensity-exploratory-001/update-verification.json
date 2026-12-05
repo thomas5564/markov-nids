@@ -1,0 +1,92 @@
+[
+  {
+    "fraction": 0.0,
+    "variant": "baseline",
+    "coefficient_L2_change": 0.0,
+    "max_probability_change_from_zero_percent": 0.0,
+    "changed_decisions": 0,
+    "adaptation_epochs": 0,
+    "learning_rate": null
+  },
+  {
+    "fraction": 0.0,
+    "variant": "enhanced",
+    "coefficient_L2_change": 0.0,
+    "max_probability_change_from_zero_percent": 0.0,
+    "changed_decisions": 0,
+    "adaptation_epochs": 0,
+    "learning_rate": null
+  },
+  {
+    "fraction": 0.01,
+    "variant": "baseline",
+    "coefficient_L2_change": 0.0026782265896020223,
+    "max_probability_change_from_zero_percent": 0.0034530810539114,
+    "changed_decisions": 0,
+    "adaptation_epochs": 5,
+    "learning_rate": 0.001
+  },
+  {
+    "fraction": 0.01,
+    "variant": "enhanced",
+    "coefficient_L2_change": 0.00555933708633666,
+    "max_probability_change_from_zero_percent": 0.008327603948276252,
+    "changed_decisions": 0,
+    "adaptation_epochs": 5,
+    "learning_rate": 0.001
+  },
+  {
+    "fraction": 0.05,
+    "variant": "baseline",
+    "coefficient_L2_change": 0.002737108454138034,
+    "max_probability_change_from_zero_percent": 0.0024938656105386037,
+    "changed_decisions": 0,
+    "adaptation_epochs": 5,
+    "learning_rate": 0.001
+  },
+  {
+    "fraction": 0.05,
+    "variant": "enhanced",
+    "coefficient_L2_change": 0.0023045244935588787,
+    "max_probability_change_from_zero_percent": 0.0017456439133459734,
+    "changed_decisions": 0,
+    "adaptation_epochs": 5,
+    "learning_rate": 0.001
+  },
+  {
+    "fraction": 0.1,
+    "variant": "baseline",
+    "coefficient_L2_change": 0.002641502519334212,
+    "max_probability_change_from_zero_percent": 0.0039753375722409445,
+    "changed_decisions": 0,
+    "adaptation_epochs": 5,
+    "learning_rate": 0.001
+  },
+  {
+    "fraction": 0.1,
+    "variant": "enhanced",
+    "coefficient_L2_change": 0.0032987584577048898,
+    "max_probability_change_from_zero_percent": 0.00797022201342834,
+    "changed_decisions": 0,
+    "adaptation_epochs": 5,
+    "learning_rate": 0.001
+  },
+  {
+    "fraction": 0.25,
+    "variant": "baseline",
+    "coefficient_L2_change": 0.0025989482663258327,
+    "max_probability_change_from_zero_percent": 0.002445913321752924,
+    "changed_decisions": 0,
+    "adaptation_epochs": 5,
+    "learning_rate": 0.001
+  },
+  {
+    "fraction": 0.25,
+    "variant": "enhanced",
+    "coefficient_L2_change": 0.0025759898950477194,
+    "max_probability_change_from_zero_percent": 0.004116903769943114,
+    "changed_decisions": 0,
+    "adaptation_epochs": 5,
+    "learning_rate": 0.001
+  }
+]

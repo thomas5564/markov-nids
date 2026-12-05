@@ -1,0 +1,43 @@
+{
+  "aggregate_connection_rate_per_second": 0.009370192828575746,
+  "capture_end": 81648.934096,
+  "capture_start": 7.07101,
+  "config_sha256": "d21243ad7aaa1835f62f6930f82ec6e056cdcb69d091025d6bc805e45895230e",
+  "created_at_utc": "2026-10-13T15:45:24.763607+00:00",
+  "dataset": "CTU-IDSEVAL-6 benign user traffic",
+  "destination_port_distribution": {
+    "443": 0.869281045751634,
+    "80": 0.13071895424836602
+  },
+  "duration_seconds": 81641.863086,
+  "feature_totals": {
+    "completed_handshake_count": 699,
+    "connection_attempt_count": 765,
+    "rejected_attempt_count": 6
+  },
+  "lab_open_port_coverage": 1.0,
+  "limitations": [
+    "Known-benign input is assumed; this tool does not establish labels.",
+    "TCP-only statistics; application protocols are not inferred from port numbers.",
+    "Session duration requires an observed SYN-ACK, excludes unclosed sessions, and ends at the first FIN/RST; final handshake ACK is not required for this duration statistic.",
+    "First and last windows may be partial; no cross-capture transitions are created.",
+    "Lab port mapping and quiet/normal/busy parameters require an explicit modeling decision; config profiles are unchanged."
+  ],
+  "mean_syn_to_first_fin_or_rst_seconds": 71.14933192545713,
+  "network": "network_b",
+  "observed_closed_session_count": 711,
+  "observed_initiator_count": 1,
+  "packet_count": 75356,
+  "per_observed_initiator_rate_per_second": 0.009370192828575746,
+  "rejected_attempt_fraction": 0.00784313725490196,
+  "role": "benign_reference_parameterization",
+  "settings": {
+    "flow_timeout_seconds": 120,
+    "target_subnet": null,
+    "window_seconds": 10
+  },
+  "source_path": "/Users/thomaschoo/Downloads/COMP-631/pcap/ctu-idseval-6-benign-user-traffic-1.pcap",
+  "source_sha256": "e09df1ac62d9753ed2360373915427432292192dc06e20572e45716a2932c8ce",
+  "window_count": 8165,
+  "windows_path": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/reference/network_b/profile.windows.csv"
+}

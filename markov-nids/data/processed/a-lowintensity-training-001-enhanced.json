@@ -1,0 +1,43 @@
+{
+  "network": "network_a",
+  "role": "training",
+  "run_ids": [
+    "a-lowintensity-training-001"
+  ],
+  "csv": "a-lowintensity-training-001-enhanced.csv",
+  "sha256": "d7d53f8fd0a26eda441f9539bea78b995e372dd983d20fd20ecfa65e55a76901",
+  "pcap": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/a-lowintensity-training-001.pcap",
+  "pcap_sha256": "236e7a125b114503cf68bd49e6c239ee940d920319c68de9d7c4c793e145d87f",
+  "source_windows": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/a-lowintensity-training-001-windows.csv",
+  "source_windows_sha256": "ca8a8479e5ca4108142bfa2e95e1c194e0accc5979f12f4db0821e83a3fa40e1",
+  "packet_audit": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/a-lowintensity-training-001-pcap-audit.json",
+  "packet_audit_sha256": "486a145cea0bcc4512a10cb1bb0c3824a4ed568c5845744e13834541555738ad",
+  "scan_metadata": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/a-lowintensity-training-001-scan1.json",
+  "scan_metadata_sha256": "94eafc71ea70457575069af4a38bf01bbd7087a7c42630bd093993a97bd6b71d",
+  "generator_metadata": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/network_a-benign-run-1792559100-1792559903094344000.json",
+  "generator_metadata_sha256": "44cedb39baa027ca2ef785f8ecda240afc30c1cb3af7234509b52121bf6ab6ab",
+  "config_sha256": "bab8e8aabdf9980b57722efca91d0711f868db45ee2b091c80c0386f962ec29c",
+  "label_policy": "Half-open overlap with independently packet-anchored scan interval; include final SYN with 1 microsecond extension.",
+  "packet_scan_interval": [
+    1792559130.976188,
+    1792559152.0150568
+  ],
+  "selected_interval": [
+    1792559110.0,
+    1792559700.0
+  ],
+  "excluded_windows": 15,
+  "created_at_utc": "2026-10-21T05:24:34.816021+00:00",
+  "limitations": [
+    "Single scan and only three correlated positive windows.",
+    "Packet-time labels differ from process-time labels; no global clock correction applied.",
+    "PCAP anchors identify sequence but do not disambiguate every concurrent connection.",
+    "Exploratory follow-up chosen after earlier B results; fresh evaluation data needed for confirmatory claims."
+  ],
+  "source_manifest": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/a-lowintensity-training-001.json",
+  "source_manifest_sha256": "20eacb5e08fdc1f736b8e25e99a57c6584bac7f2d738c2bf114f2aabcecf88fe",
+  "markov_calibration_manifest": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/a-calibration-001.json",
+  "markov_artifact": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/models/artifacts/a-markov-calibration-001.json",
+  "markov_artifact_sha256": "87c6dc768221dd7cbbec89c529b3ae98877aa581aa919d0c9edc075bb8ad16dd",
+  "first_window_policy": "uniform"
+}

@@ -1,0 +1,296 @@
+{
+  "created_at_utc": "2026-12-01T08:50:21.917251+00:00",
+  "status": "exploratory",
+  "config_sha256": "11aa1ad9e90cfb6d23d2368bedecda22cd9a6ac235831b540bc0ddfd7081c962",
+  "separation_checks": [
+    {
+      "calibration": "network_a",
+      "data": "a_training",
+      "run_ids": [
+        "a-vm-training-001"
+      ],
+      "disjoint": true
+    },
+    {
+      "calibration": "network_a",
+      "data": "markov_model",
+      "run_ids": [
+        "a-vm-calibration-001"
+      ],
+      "same_capture_as_scaler": true
+    },
+    {
+      "calibration": "network_b",
+      "data": "b_adaptation",
+      "run_ids": [
+        "b-balanced-adaptation-002"
+      ],
+      "disjoint": true
+    },
+    {
+      "calibration": "network_b",
+      "data": "markov_model",
+      "run_ids": [
+        "b-vm-calibration-001"
+      ],
+      "same_capture_as_scaler": true
+    },
+    {
+      "calibration": "network_b",
+      "data": "b_evaluation",
+      "run_ids": [
+        "b-fresh-evaluation-001"
+      ],
+      "disjoint": true
+    },
+    {
+      "calibration": "network_b",
+      "data": "markov_model",
+      "run_ids": [
+        "b-vm-calibration-001"
+      ],
+      "same_capture_as_scaler": true
+    },
+    {
+      "calibration": "network_b",
+      "data": "b_evaluation",
+      "run_ids": [
+        "b-fresh-evaluation-002"
+      ],
+      "disjoint": true
+    },
+    {
+      "calibration": "network_b",
+      "data": "markov_model",
+      "run_ids": [
+        "b-vm-calibration-001"
+      ],
+      "same_capture_as_scaler": true
+    },
+    {
+      "calibration": "network_b",
+      "data": "b_evaluation",
+      "run_ids": [
+        "b-fresh-evaluation-003"
+      ],
+      "disjoint": true
+    },
+    {
+      "calibration": "network_b",
+      "data": "markov_model",
+      "run_ids": [
+        "b-vm-calibration-001"
+      ],
+      "same_capture_as_scaler": true
+    }
+  ],
+  "sampling": "contiguous_balanced",
+  "adaptation_subsets": {
+    "0.0": {
+      "rows": 0,
+      "scan": 0,
+      "window_starts": []
+    },
+    "0.01": {
+      "rows": 2,
+      "scan": 1,
+      "window_starts": [
+        1793043980.0,
+        1793043990.0
+      ]
+    },
+    "0.05": {
+      "rows": 12,
+      "scan": 6,
+      "window_starts": [
+        1793043980.0,
+        1793043990.0,
+        1793044000.0,
+        1793044010.0,
+        1793044020.0,
+        1793044030.0,
+        1793044040.0,
+        1793044050.0,
+        1793044060.0,
+        1793044070.0,
+        1793044080.0,
+        1793044090.0
+      ]
+    },
+    "0.1": {
+      "rows": 24,
+      "scan": 12,
+      "window_starts": [
+        1793043920.0,
+        1793043930.0,
+        1793043940.0,
+        1793043950.0,
+        1793043960.0,
+        1793043970.0,
+        1793043980.0,
+        1793043990.0,
+        1793044000.0,
+        1793044010.0,
+        1793044020.0,
+        1793044030.0,
+        1793044040.0,
+        1793044050.0,
+        1793044060.0,
+        1793044070.0,
+        1793044080.0,
+        1793044090.0,
+        1793044100.0,
+        1793044110.0,
+        1793044120.0,
+        1793044130.0,
+        1793044140.0,
+        1793044150.0
+      ]
+    },
+    "0.25": {
+      "rows": 61,
+      "scan": 30,
+      "window_starts": [
+        1793043590.0,
+        1793043600.0,
+        1793043610.0,
+        1793043620.0,
+        1793043630.0,
+        1793043640.0,
+        1793043650.0,
+        1793043660.0,
+        1793043670.0,
+        1793043680.0,
+        1793043690.0,
+        1793043700.0,
+        1793043710.0,
+        1793043720.0,
+        1793043730.0,
+        1793043740.0,
+        1793043750.0,
+        1793043760.0,
+        1793043770.0,
+        1793043780.0,
+        1793043790.0,
+        1793043800.0,
+        1793043810.0,
+        1793043820.0,
+        1793043830.0,
+        1793043840.0,
+        1793043850.0,
+        1793043860.0,
+        1793043870.0,
+        1793043880.0,
+        1793043890.0,
+        1793043900.0,
+        1793043910.0,
+        1793043920.0,
+        1793043930.0,
+        1793043940.0,
+        1793043950.0,
+        1793043960.0,
+        1793043970.0,
+        1793043980.0,
+        1793043990.0,
+        1793044000.0,
+        1793044010.0,
+        1793044020.0,
+        1793044030.0,
+        1793044040.0,
+        1793044050.0,
+        1793044060.0,
+        1793044070.0,
+        1793044080.0,
+        1793044090.0,
+        1793044100.0,
+        1793044110.0,
+        1793044120.0,
+        1793044130.0,
+        1793044140.0,
+        1793044150.0,
+        1793044160.0,
+        1793044170.0,
+        1793044180.0,
+        1793044190.0
+      ]
+    }
+  },
+  "count_scaling": {
+    "network_a": {
+      "network": "network_a",
+      "features": [
+        "connection_attempt_count",
+        "distinct_destination_port_count",
+        "completed_handshake_count",
+        "rejected_attempt_count"
+      ],
+      "mean": [
+        34.92307692307692,
+        1.8717948717948718,
+        34.705128205128204,
+        0.21794871794871795
+      ],
+      "sd": [
+        42.219745420277675,
+        1.3714952943914183,
+        42.007663822871166,
+        1.0
+      ],
+      "raw_sd": [
+        42.219745420277675,
+        1.3714952943914183,
+        42.007663822871166,
+        0.5225047146747396
+      ],
+      "sd_floor": 1.0,
+      "calibration_run_ids": [
+        "a-vm-calibration-001"
+      ],
+      "calibration_sha256": "075a90cbd0491dfed954bd3652ce0e92758c7f38a16329080d5488f128771c9d"
+    },
+    "network_b": {
+      "network": "network_b",
+      "features": [
+        "connection_attempt_count",
+        "distinct_destination_port_count",
+        "completed_handshake_count",
+        "rejected_attempt_count"
+      ],
+      "mean": [
+        6.480392156862745,
+        0.9901960784313726,
+        6.4411764705882355,
+        0.0392156862745098
+      ],
+      "sd": [
+        7.772160463962736,
+        1.0,
+        7.7200700106189615,
+        1.0
+      ],
+      "raw_sd": [
+        7.772160463962736,
+        0.9851355837731147,
+        7.7200700106189615,
+        0.1941077438551308
+      ],
+      "sd_floor": 1.0,
+      "calibration_run_ids": [
+        "b-vm-calibration-001"
+      ],
+      "calibration_sha256": "e3583e2c358f124bf71d9be62991d077b2b5eab9ce3d28fc1a34509e40d6383d"
+    }
+  },
+  "a_training": [
+    "experiments/results/a-training-repair-001/a-training-packet-labels.json",
+    "experiments/results/markov-rolling-sum-10w-exploratory-001/a-training-augmented.json"
+  ],
+  "a_fixed_metrics": "experiments/results/markov-rolling-sum-10w-exploratory-001/metrics.csv",
+  "b_sessions": [
+    "experiments/results/markov-rolling-sum-10w-exploratory-001/b-balanced-adaptation-002-augmented.json",
+    "experiments/results/markov-rolling-sum-10w-exploratory-001/b-fresh-evaluation-001-augmented.json",
+    "experiments/results/markov-rolling-sum-10w-exploratory-001/b-fresh-evaluation-002-augmented.json",
+    "experiments/results/markov-rolling-sum-10w-exploratory-001/b-fresh-evaluation-003-augmented.json"
+  ],
+  "note": "B evaluation captures were already inspected; do not select settings from these scores."
+}

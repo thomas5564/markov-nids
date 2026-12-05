@@ -1,0 +1,13 @@
+{
+  "status": "completed",
+  "run_id": "b-fresh-evaluation-003",
+  "dataset_manifest": "/home/thomas/markov-nids/data/collections/b-fresh-evaluation-003/finalized/packet-dataset.json",
+  "dataset_sha256": "bced5a7313bdec5026187fc7ff456edb05dce16d55158fcdc0b9104d65c3668c",
+  "ordering": {
+    "packet_count": 31603,
+    "backward_adjacent_pairs": 115,
+    "policy": "Stable timestamp sort; original record bytes and timestamp precision preserved",
+    "original_pcap_sha256": "ab48899afbf6280cdc9e1c4f6c8aa9918d95847fa4f1133092fecaefb43fa7f0",
+    "sorted_pcap_sha256": "4b1fd9176c756a5817c15cb1a116137af7bea4b3ccc0aae2887801bc8ea0156c"
+  }
+}

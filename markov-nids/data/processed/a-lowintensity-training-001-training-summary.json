@@ -1,0 +1,60 @@
+{
+  "run_id": "a-lowintensity-training-001",
+  "rows": 59,
+  "class_counts": {
+    "benign": 56,
+    "scan": 3
+  },
+  "packet_interval": [
+    1792559130.976188,
+    1792559152.0150568
+  ],
+  "dataset": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/a-lowintensity-training-001-enhanced.json",
+  "dataset_sha256": "fd08faed4445a5782478fd34391370db4bb123f4dc9a205ecbf7c695a599e70f",
+  "settings": {
+    "hidden_layer_sizes": [
+      32,
+      16
+    ],
+    "activation": "relu",
+    "epochs": 50,
+    "batch_size": 32,
+    "learning_rate": 0.01,
+    "alpha": 0.0001,
+    "seed": 631,
+    "threshold": 0.5,
+    "adaptation_fractions": [
+      0.0,
+      0.01,
+      0.05,
+      0.1,
+      0.25
+    ],
+    "finetune_epochs": 5,
+    "finetune_learning_rate_multiplier": 0.1
+  },
+  "results": {
+    "baseline": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "enhanced": {
+      "f1": 0.5,
+      "precision": 1.0,
+      "recall": 0.3333333333333333
+    }
+  },
+  "model_hashes": {
+    "a-lowintensity-training-001-baseline.joblib": "5c66a6200bca3b8ea7d70d6b4d74bd5387a9e63bb44e2f71d4c1c36ab36119df",
+    "a-lowintensity-training-001-enhanced.joblib": "61038af7f731f1aaea8fc9d1f7868161525821db711ef352680c89ee5377102d"
+  },
+  "previous_artifacts_unchanged": true,
+  "interpretation": "In-sample diagnostics only; no new B evaluation or hyperparameter tuning performed.",
+  "limitations": [
+    "Single scan and only three correlated positive windows.",
+    "Packet-time labels differ from process-time labels; no global clock correction applied.",
+    "PCAP anchors identify sequence but do not disambiguate every concurrent connection.",
+    "Exploratory follow-up chosen after earlier B results; fresh evaluation data needed for confirmatory claims."
+  ]
+}

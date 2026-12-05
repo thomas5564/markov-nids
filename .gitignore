@@ -1,0 +1,22 @@
+# Large datasets and packet captures
+/datasets/
+/pcap/
+*.pcap
+*.pcapng
+
+# Archives
+/markov-nids-handoff.zip
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+
+# macOS
+.DS_Store

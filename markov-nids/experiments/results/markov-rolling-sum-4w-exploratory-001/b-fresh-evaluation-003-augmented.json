@@ -1,0 +1,59 @@
+{
+  "network": "network_b",
+  "role": "evaluation",
+  "run_ids": [
+    "b-fresh-evaluation-003"
+  ],
+  "csv": "b-fresh-evaluation-003-augmented.csv",
+  "sha256": "da349f8912bcf5266bd59dc81d35b2552990cd722067bbce226c1f93e84bd852",
+  "source_windows": "/home/thomas/markov-nids/data/collections/b-fresh-evaluation-003/finalized/windows.csv",
+  "source_windows_sha256": "2412314229e109e4a38af6deb4605712b48bc550a2850a294b5d516b3610185f",
+  "session": "/home/thomas/markov-nids/data/collections/b-fresh-evaluation-003/finalized/capture-session.json",
+  "session_sha256": "5ee9bcbb899a1a5e944a03e93f1e98d1e1ec72f23d77f969773058697a22027d",
+  "pcap": "/home/thomas/markov-nids/data/collections/b-fresh-evaluation-003/finalized/capture.sorted.pcap",
+  "pcap_sha256": "4b1fd9176c756a5817c15cb1a116137af7bea4b3ccc0aae2887801bc8ea0156c",
+  "scan_metadata": [
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-fresh-evaluation-003/scan-1.json",
+      "sha256": "eaade95c37ef070fe24b8cc3b759bf0d7646677d415b1bda7ba206eed2204490"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-fresh-evaluation-003/scan-2.json",
+      "sha256": "af3111975e4f49042927617dd865499373e048bdb1b0373ba622fd97728a8749"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-fresh-evaluation-003/scan-3.json",
+      "sha256": "1a268cbf788c534577dc834a2e389f8a5083870ac6e5d23c3f4676cccadacbed"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-fresh-evaluation-003/scan-4.json",
+      "sha256": "f324c4c7edbbe38ad9d1ba842a235e0075bfa8754bd14566db125615291b1934"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-fresh-evaluation-003/scan-5.json",
+      "sha256": "1b35d18b99845298f86cb2910fc8fd111c2bd34a7d53b63690a762241e9a96d7"
+    }
+  ],
+  "config_sha256": "0c7f1250386083b4be38af9635e65f29d9d4b9e5a255e00780db5f2d10d8c7a4",
+  "label_policy": "window contains a protocol-attributed scan SYN",
+  "partial_edge_windows_dropped": 2,
+  "rows": 94,
+  "positive_windows": 19,
+  "original_pcap": "/home/thomas/markov-nids/data/collections/b-fresh-evaluation-003/capture.pcap",
+  "original_pcap_sha256": "ab48899afbf6280cdc9e1c4f6c8aa9918d95847fa4f1133092fecaefb43fa7f0",
+  "ordering_audit_sha256": "7da0366aab6e593c5c215a9f0d15553c7c1f80edf04f510a8bb9748113fbf873",
+  "acquisition_clock_sha256": "43fbd92423ead4d6e34d12a8b5104e586f5c03933b76262e221190cb80166ae9",
+  "original_manifest": "/home/thomas/markov-nids/data/collections/b-fresh-evaluation-003/finalized/dataset.json",
+  "original_manifest_sha256": "dbbd2a232fdf8023cd269231be3cd4e5e2d8a2e424df2f13d84797fe802be94a",
+  "packet_label_audit": "/home/thomas/markov-nids/data/collections/b-fresh-evaluation-003/finalized/packet-dataset-packet-audit.json",
+  "packet_label_audit_sha256": "d550de396618e18bfa4dcd01f9da4af607b76caa94c731a33d600ae2b22bf451",
+  "source_manifest": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/b-fresh-evaluation-003/finalized/packet-dataset.json",
+  "source_manifest_sha256": "bced5a7313bdec5026187fc7ff456edb05dce16d55158fcdc0b9104d65c3668c",
+  "markov_calibration_manifest": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/b-vm-calibration-001/finalized/dataset.json",
+  "markov_artifact": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/models/artifacts/b-vm-markov-001.json",
+  "markov_artifact_sha256": "dbc517633405dde84d9db72d98ef8f4d1a8ebcc14b2f1060adc37d146c38c7be",
+  "first_window_policy": "uniform",
+  "created_at_utc": "2026-12-01T06:26:15.120462+00:00",
+  "markov_history_windows": 4,
+  "markov_history_aggregate": "sum"
+}

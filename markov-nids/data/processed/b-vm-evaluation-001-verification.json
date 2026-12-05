@@ -1,0 +1,92 @@
+{
+  "status": "verified",
+  "run_id": "b-vm-evaluation-001",
+  "rows": 92,
+  "positive_windows": 20,
+  "negative_windows": 72,
+  "scans": 5,
+  "packet_count": 29728,
+  "backward_adjacent_pairs": 64,
+  "max_clock_error_seconds": 0.0009361670308862813,
+  "clock_samples": 1880,
+  "port24_anchors": [
+    [
+      {
+        "timestamp": 1792610140.324893,
+        "target": "10.64.0.11"
+      },
+      {
+        "timestamp": 1792610140.32505,
+        "target": "10.64.0.12"
+      },
+      {
+        "timestamp": 1792610140.325133,
+        "target": "10.64.0.13"
+      }
+    ],
+    [
+      {
+        "timestamp": 1792610260.370786,
+        "target": "10.64.0.11"
+      },
+      {
+        "timestamp": 1792610260.370961,
+        "target": "10.64.0.12"
+      },
+      {
+        "timestamp": 1792610260.37105,
+        "target": "10.64.0.13"
+      }
+    ],
+    [
+      {
+        "timestamp": 1792610380.355025,
+        "target": "10.64.0.11"
+      },
+      {
+        "timestamp": 1792610380.355185,
+        "target": "10.64.0.12"
+      },
+      {
+        "timestamp": 1792610380.355273,
+        "target": "10.64.0.13"
+      }
+    ],
+    [
+      {
+        "timestamp": 1792610500.356787,
+        "target": "10.64.0.11"
+      },
+      {
+        "timestamp": 1792610500.356949,
+        "target": "10.64.0.12"
+      },
+      {
+        "timestamp": 1792610500.357042,
+        "target": "10.64.0.13"
+      }
+    ],
+    [
+      {
+        "timestamp": 1792610620.395742,
+        "target": "10.64.0.11"
+      },
+      {
+        "timestamp": 1792610620.395861,
+        "target": "10.64.0.12"
+      },
+      {
+        "timestamp": 1792610620.395918,
+        "target": "10.64.0.13"
+      }
+    ]
+  ],
+  "checks": [
+    "all source hashes match",
+    "offline sorting/extraction/labels reproduce byte-for-byte",
+    "scan metadata successful and packet anchors inside scan intervals",
+    "frozen config matches calibration"
+  ],
+  "manifest_sha256": "5fc317943e3e0058307173f796e18f4d95078885ace9b35754e67a9124ebba48",
+  "note": "Ubuntu paths preserved and mapped explicitly to imported local files."
+}

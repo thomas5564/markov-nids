@@ -1,0 +1,65 @@
+{
+  "run_id": "b-lowintensity-evaluation-001",
+  "status": "ground_truth_timing_unresolved_do_not_report_detection_metrics",
+  "source_windows": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/b-lowintensity-evaluation-001-windows.csv",
+  "source_sha256": "8e1cedf8ffe3496b181f68429d385aaa9fdbd8c9cb1f6abb7ce232f4d152ed01",
+  "scan_metadata_sha256": "0aedbf20bcd8084d0798da4b30b4b306d1ecdc1d452dc1408d85a227c40b5f54",
+  "generator_metadata_sha256": "af114ccd190c43c3d0c8d62433860197817ae60ae74afa03ae0d595dfbf93a80",
+  "windows": 105,
+  "continuous": true,
+  "totals": {
+    "connection_attempt_count": 589,
+    "completed_handshake_count": 574,
+    "rejected_attempt_count": 15
+  },
+  "extra_counts_above_benign_runner": {
+    "connection_attempt_count": 24,
+    "completed_handshake_count": 15,
+    "rejected_attempt_count": 9
+  },
+  "scan_interval": [
+    1792557472.676167,
+    1792557496.737812
+  ],
+  "windows_overlapping_recorded_scan": [
+    {
+      "window_start": "1792557470.0",
+      "window_end": "1792557480.0",
+      "connection_attempt_count": "10",
+      "distinct_destination_port_count": "2",
+      "completed_handshake_count": "10",
+      "rejected_attempt_count": "0"
+    },
+    {
+      "window_start": "1792557480.0",
+      "window_end": "1792557490.0",
+      "connection_attempt_count": "21",
+      "distinct_destination_port_count": "2",
+      "completed_handshake_count": "21",
+      "rejected_attempt_count": "0"
+    },
+    {
+      "window_start": "1792557490.0",
+      "window_end": "1792557500.0",
+      "connection_attempt_count": "3",
+      "distinct_destination_port_count": "1",
+      "completed_handshake_count": "3",
+      "rejected_attempt_count": "0"
+    }
+  ],
+  "high_rejection_windows": [
+    {
+      "window_start": "1792557430.0",
+      "window_end": "1792557440.0",
+      "connection_attempt_count": "13",
+      "distinct_destination_port_count": "5",
+      "completed_handshake_count": "4",
+      "rejected_attempt_count": "9"
+    }
+  ],
+  "limitations": [
+    "No raw PCAP available for attribution or timestamp verification.",
+    "Do not infer a correction from feature spikes or choose a shift to maximize detection scores.",
+    "Reported scan interval does not align with the strongest apparent scan activity."
+  ]
+}

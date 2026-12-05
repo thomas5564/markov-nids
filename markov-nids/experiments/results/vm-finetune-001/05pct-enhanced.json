@@ -1,0 +1,416 @@
+{
+  "original_training": {
+    "schema_version": 1,
+    "created_at_utc": "2026-10-21T18:30:08.365034+00:00",
+    "variant": "enhanced",
+    "features": [
+      "connection_attempt_count",
+      "distinct_destination_port_count",
+      "completed_handshake_count",
+      "rejected_attempt_count",
+      "markov_abnormality"
+    ],
+    "settings": {
+      "hidden_layer_sizes": [
+        32,
+        16
+      ],
+      "activation": "relu",
+      "epochs": 50,
+      "batch_size": 32,
+      "learning_rate": 0.01,
+      "alpha": 0.0001,
+      "seed": 631,
+      "threshold": 0.5,
+      "adaptation_fractions": [
+        0.0,
+        0.01,
+        0.05,
+        0.1,
+        0.25
+      ],
+      "finetune_epochs": 5,
+      "finetune_learning_rate_multiplier": 0.1
+    },
+    "training_dataset": {
+      "network": "network_a",
+      "role": "training",
+      "run_ids": [
+        "a-vm-training-001"
+      ],
+      "csv": "a-vm-training-001-augmented.csv",
+      "sha256": "ebe10dec49d27dd76e97e6fe4163b9bef5ed4d19727dcdc9b48b2fdaacb22390",
+      "source_windows": "/home/thomas/markov-nids/data/collections/a-vm-training-001/finalized/windows.csv",
+      "source_windows_sha256": "5e23610ec2304b146d0d1d1c2f1680a3577f2a3d61101f193fe90f43e5b26468",
+      "session": "/home/thomas/markov-nids/data/collections/a-vm-training-001/finalized/capture-session.json",
+      "session_sha256": "3a14ee70cff9d50ac393da35844b02ea9eb0d49e3876e84ae3ba65e901829c0a",
+      "pcap": "/home/thomas/markov-nids/data/collections/a-vm-training-001/finalized/capture.sorted.pcap",
+      "pcap_sha256": "8dc58fc9c8ca03e45a36336785f75d78dd943d70f05357bcffdc781eee187f72",
+      "scan_metadata": [
+        {
+          "path": "/home/thomas/markov-nids/data/collections/a-vm-training-001/scan-1.json",
+          "sha256": "5e1ab65822f6124b7582c116898373f3332699db7f26940c8b9bdbfb5b50d43b"
+        },
+        {
+          "path": "/home/thomas/markov-nids/data/collections/a-vm-training-001/scan-2.json",
+          "sha256": "a0e9162b11752bd8ac37b7db50805ef7c3bfbc442669dd76bf9f3a5ad040166a"
+        },
+        {
+          "path": "/home/thomas/markov-nids/data/collections/a-vm-training-001/scan-3.json",
+          "sha256": "4131a29c8116bd738a5d54fa57274157785fbe86493d495bc661a5db652f068a"
+        },
+        {
+          "path": "/home/thomas/markov-nids/data/collections/a-vm-training-001/scan-4.json",
+          "sha256": "f5c692008e02cf970f0a49b6bb3cf255862505ae391b9bfb3ea2e341ee1b8ab3"
+        },
+        {
+          "path": "/home/thomas/markov-nids/data/collections/a-vm-training-001/scan-5.json",
+          "sha256": "b241ca98e7fa1cdeed9964a85a638a053685e1e386b6fa92800270cd4980bb9f"
+        }
+      ],
+      "config_sha256": "d2bdf731bdc1a8c8fe61d6276fbdad524cc0237573bdc74ca7e1d87461bbe7c7",
+      "label_policy": "half-open scan interval overlap",
+      "partial_edge_windows_dropped": 2,
+      "rows": 94,
+      "positive_windows": 20,
+      "original_pcap": "/home/thomas/markov-nids/data/collections/a-vm-training-001/capture.pcap",
+      "original_pcap_sha256": "046c55af188ddcb2484060373f63cae1381757e3bc569c9713f25faa051fa2b6",
+      "ordering_audit_sha256": "eabfab882fce2362d7d58c41acba687f9cf7fecb58db3c3e15aea5cc9f287b7c",
+      "acquisition_clock_sha256": "ca8397efdfe0ed7142ef8be6c26b4f7b7bdc961b2ca5f3cf0c5ba653cf362b12",
+      "source_manifest": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/a-vm-training-001/finalized/dataset.json",
+      "source_manifest_sha256": "5805855db87ba84623fbf86b361e95200550475dce548221e1a85cc7c86fe79e",
+      "markov_calibration_manifest": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/a-vm-calibration-001/finalized/dataset.json",
+      "markov_artifact": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/models/artifacts/a-vm-markov-001.json",
+      "markov_artifact_sha256": "b8f5b1912dbf6f189144f3f2d32183abb8633eec89972fa91f423be143bcc81a",
+      "first_window_policy": "uniform",
+      "created_at_utc": "2026-10-21T18:30:08.291293+00:00",
+      "verified_markov_calibration": {
+        "network": "network_a",
+        "role": "calibration",
+        "run_ids": [
+          "a-vm-calibration-001"
+        ],
+        "csv": "dataset.csv",
+        "sha256": "075a90cbd0491dfed954bd3652ce0e92758c7f38a16329080d5488f128771c9d",
+        "source_windows": "/home/thomas/markov-nids/data/collections/a-vm-calibration-001/finalized/windows.csv",
+        "source_windows_sha256": "ad7a68dfb2f60b269341be8b38f7d81300e0a6ad7ac1548d747bfe7b54130da8",
+        "session": "/home/thomas/markov-nids/data/collections/a-vm-calibration-001/finalized/capture-session.json",
+        "session_sha256": "e067cdd3c2dbcc4ddb2e514c53712c2bf4ed536e119c3fb8afe64c853be690e0",
+        "pcap": "/home/thomas/markov-nids/data/collections/a-vm-calibration-001/finalized/capture.sorted.pcap",
+        "pcap_sha256": "f8d2a749a378fbf4a8984b1eb44e4b22678ae28d3415b7b03393bc93bd0de306",
+        "scan_metadata": [],
+        "config_sha256": "d2bdf731bdc1a8c8fe61d6276fbdad524cc0237573bdc74ca7e1d87461bbe7c7",
+        "label_policy": "half-open scan interval overlap",
+        "partial_edge_windows_dropped": 2,
+        "rows": 78,
+        "positive_windows": 0,
+        "original_pcap": "/home/thomas/markov-nids/data/collections/a-vm-calibration-001/capture.pcap",
+        "original_pcap_sha256": "0ada4239872fae5a405eae790c41fee52556d56876fb6569b04c73357c016d96",
+        "ordering_audit_sha256": "a5fc599711eb203c47b7dd91bc2e6efa7eb3946b12c6fed7973c0f4d1852088c",
+        "acquisition_clock_sha256": "bdcd8c6b73abc5be0268e41525bda85639767eb1f7b8fbd4572c10d1d5b3c4f2"
+      }
+    },
+    "training_rows": 94,
+    "class_counts": {
+      "0": 74,
+      "1": 20
+    },
+    "config_sha256": "d2bdf731bdc1a8c8fe61d6276fbdad524cc0237573bdc74ca7e1d87461bbe7c7",
+    "config": {
+      "reference": {
+        "target_subnet": null,
+        "datasets": {
+          "network_a": "CICIDS2017 Monday",
+          "network_b": "CTU-IDSEVAL-6 benign user traffic"
+        },
+        "generator_overrides": {
+          "network_b": {
+            "connection_rate_per_second": 1.0,
+            "window_state_probabilities": {
+              "quiet": 0.25,
+              "normal": 0.5,
+              "busy": 0.25
+            },
+            "window_rate_multipliers": {
+              "quiet": 0.2,
+              "normal": 1.0,
+              "busy": 1.8
+            }
+          }
+        }
+      },
+      "network": {
+        "client_address": "10.63.0.2/24",
+        "gateway_client_address": "10.63.0.1/24",
+        "gateway_protected_address": "10.64.0.1/24",
+        "server_addresses": [
+          "10.64.0.11/24",
+          "10.64.0.12/24",
+          "10.64.0.13/24"
+        ],
+        "mac_client_subnet": "192.168.64.0/24",
+        "network_a_uplink_root_address": "169.254.63.1/30",
+        "network_a_uplink_gateway_address": "169.254.63.2/30",
+        "network_b_uplink_root_address": "169.254.63.5/30",
+        "network_b_uplink_gateway_address": "169.254.63.6/30",
+        "server_ports": [
+          21,
+          22,
+          80,
+          443,
+          8080
+        ],
+        "closed_server_ports": [
+          23,
+          25
+        ],
+        "connect_timeout_seconds": 3
+      },
+      "capture": {
+        "interface": "uplink0",
+        "window_seconds": 10,
+        "flow_timeout_seconds": 120
+      },
+      "traffic": {
+        "status_interval_seconds": 10,
+        "max_concurrent_connections": 256,
+        "metadata_directory": "data/processed",
+        "profiles": {
+          "network_a": {
+            "profile_name": "network_a",
+            "num_clients": 1,
+            "connection_rate_per_second": 4.539558256023195,
+            "avg_connection_duration_seconds": 40.05395571967146,
+            "rejection_probability": 0.007175043851690558,
+            "window_state_probabilities": {
+              "quiet": 0.34397528321318227,
+              "normal": 0.325437693099897,
+              "busy": 0.3305870236869207
+            },
+            "window_rate_multipliers": {
+              "quiet": 0.09733262232962737,
+              "normal": 0.5644288752076637,
+              "busy": 2.368010528275024
+            },
+            "window_port_pools": {
+              "quiet": [
+                21,
+                22,
+                80,
+                443,
+                8080
+              ],
+              "normal": [
+                21,
+                22,
+                80,
+                443,
+                8080
+              ],
+              "busy": [
+                21,
+                22,
+                80,
+                443,
+                8080
+              ]
+            },
+            "port_distribution": {
+              "21": 0.0035322364674557124,
+              "22": 0.008111061517861265,
+              "80": 0.2625244332261093,
+              "443": 0.7252858879842397,
+              "8080": 0.0005463808043341081
+            },
+            "protocol_mix": {
+              "tcp": 1.0
+            },
+            "target_subnet": "10.64.0.0/24",
+            "seed": 101
+          },
+          "network_b": {
+            "profile_name": "network_b",
+            "num_clients": 1,
+            "connection_rate_per_second": 1.0,
+            "avg_connection_duration_seconds": 71.14933192545713,
+            "rejection_probability": 0.00784313725490196,
+            "window_state_probabilities": {
+              "quiet": 0.25,
+              "normal": 0.5,
+              "busy": 0.25
+            },
+            "window_rate_multipliers": {
+              "quiet": 0.2,
+              "normal": 1.0,
+              "busy": 1.8
+            },
+            "window_port_pools": {
+              "quiet": [
+                80,
+                443
+              ],
+              "normal": [
+                80,
+                443
+              ],
+              "busy": [
+                80,
+                443
+              ]
+            },
+            "port_distribution": {
+              "80": 0.13071895424836602,
+              "443": 0.869281045751634
+            },
+            "protocol_mix": {
+              "tcp": 1.0
+            },
+            "target_subnet": "10.64.0.0/24",
+            "seed": 202
+          }
+        }
+      },
+      "classifier": {
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "activation": "relu",
+        "epochs": 50,
+        "batch_size": 32,
+        "learning_rate": 0.01,
+        "alpha": 0.0001,
+        "seed": 631,
+        "threshold": 0.5,
+        "adaptation_fractions": [
+          0.0,
+          0.01,
+          0.05,
+          0.1,
+          0.25
+        ],
+        "finetune_epochs": 5,
+        "finetune_learning_rate_multiplier": 0.1
+      },
+      "markov": {
+        "alpha": 1.0,
+        "first_window_policy": "uniform"
+      },
+      "scan": {
+        "ports": "1-1024,8080",
+        "delay_milliseconds": 100,
+        "max_retries": 0,
+        "timeout_seconds": 900
+      },
+      "scan_profiles": {
+        "low_intensity": {
+          "ports": "21-25,80,443,8080",
+          "delay_milliseconds": 3000,
+          "max_retries": 0,
+          "timeout_seconds": 300
+        }
+      },
+      "collection": {
+        "duration_seconds": 600,
+        "scan_offsets_seconds": [
+          30,
+          150,
+          270,
+          390,
+          510
+        ],
+        "scan_profile": "low_intensity",
+        "capture_ready_timeout_seconds": 10,
+        "poll_seconds": 0.5,
+        "max_clock_error_seconds": 0.1,
+        "max_drain_seconds": 600
+      }
+    },
+    "manifest_sha256": "c61cbf4085050b7a70a1cc2ce2e362d52595f35de0b5e041b1692156bc5ea199",
+    "versions": {
+      "python": "3.14.7",
+      "numpy": "2.5.4",
+      "sklearn": "1.9.1"
+    },
+    "loss_history": [
+      0.7824014833127313,
+      0.7706537930815044,
+      0.7595103073440588,
+      0.7489546764483356,
+      0.7389106180067307,
+      0.729321073761324,
+      0.7201581351389876,
+      0.7113873967537611,
+      0.7029790776853788,
+      0.6950187623639684,
+      0.6873644105519411,
+      0.6799183617803567,
+      0.6727035114840089,
+      0.6657072484204317,
+      0.6589349416020681,
+      0.6523778521731348,
+      0.6460068225071106,
+      0.6398228129656617,
+      0.633810681880566,
+      0.6279652190612618,
+      0.6222890074435664,
+      0.6167977100892325,
+      0.6114275600387156,
+      0.6061685100278783,
+      0.601018340012916,
+      0.5959751006678979,
+      0.5910311054518155,
+      0.5861724988787708,
+      0.5814453345319953,
+      0.576815859615518,
+      0.5722612019205641,
+      0.5679313777732409,
+      0.5640683420566888,
+      0.5602462770027747,
+      0.5564557123698183,
+      0.5527087836760279,
+      0.5490073695857364,
+      0.5453491092319375,
+      0.5417312226518066,
+      0.5381514459090199,
+      0.5346085195628008,
+      0.5311021466830657,
+      0.5276325561602994,
+      0.5241981305387833,
+      0.5208004114747419,
+      0.517440990233974,
+      0.5141090732887741,
+      0.5107572615154843,
+      0.5074283400503801,
+      0.5041386652465413
+    ],
+    "training_metrics": {
+      "f1": 0.6666666666666666,
+      "precision": 1.0,
+      "recall": 0.5
+    },
+    "metrics_note": "Training fit diagnostics only; these are not held-out performance results."
+  },
+  "source_model": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/models/artifacts/a-vm-enhanced-001.joblib",
+  "source_model_sha256": "80b98087a75330f9325aee6afe379bf940d408124570dde836556b795da96989",
+  "adaptation_manifest": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/b-vm-adaptation-001-augmented.json",
+  "adaptation_manifest_sha256": "c26d2247cb3da09a2f67a9c793b4f6bfeea88e00d13967979d77772b21ae984b",
+  "fraction": 0.05,
+  "indices": [
+    87,
+    46,
+    6,
+    5
+  ],
+  "seed": 631,
+  "epochs": 5,
+  "learning_rate": 0.001,
+  "losses": [
+    0.45661960601000734,
+    0.45617133003477023,
+    0.45572346578722095,
+    0.45527601256738953,
+    0.45482896967886294
+  ],
+  "evaluation": null
+}

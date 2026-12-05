@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "run_id": "a-vm-training-001",
+  "dataset_sha256": "5805855db87ba84623fbf86b361e95200550475dce548221e1a85cc7c86fe79e",
+  "ordering": {
+    "packet_count": 79406,
+    "backward_adjacent_pairs": 218,
+    "policy": "Stable timestamp sort; original record bytes and timestamp precision preserved",
+    "original_pcap_sha256": "046c55af188ddcb2484060373f63cae1381757e3bc569c9713f25faa051fa2b6",
+    "sorted_pcap_sha256": "8dc58fc9c8ca03e45a36336785f75d78dd943d70f05357bcffdc781eee187f72"
+  }
+}

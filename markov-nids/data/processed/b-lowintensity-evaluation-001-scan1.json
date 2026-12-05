@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "kind": "lab_scan",
+  "scan_id": "399d76b4-6ee8-45be-a3c8-42a6d5d0a62f",
+  "run_id": "b-lowintensity-evaluation-001",
+  "network": "network_b",
+  "IS_SCAN": 1,
+  "status": "completed",
+  "config_sha256": "bab8e8aabdf9980b57722efca91d0711f868db45ee2b091c80c0386f962ec29c",
+  "command": [
+    "nmap",
+    "-sT",
+    "-Pn",
+    "-n",
+    "-r",
+    "--max-parallelism",
+    "1",
+    "--max-retries",
+    "0",
+    "--scan-delay",
+    "3000ms",
+    "-p",
+    "21-25,80,443,8080",
+    "10.64.0.11",
+    "10.64.0.12",
+    "10.64.0.13"
+  ],
+  "scan_profile": "low_intensity",
+  "settings": {
+    "ports": "21-25,80,443,8080",
+    "delay_milliseconds": 3000,
+    "max_retries": 0,
+    "timeout_seconds": 300
+  },
+  "targets": [
+    "10.64.0.11",
+    "10.64.0.12",
+    "10.64.0.13"
+  ],
+  "start_timestamp": 1792557472.676167,
+  "end_timestamp": 1792557496.737812,
+  "returncode": 0,
+  "stdout": "Starting Nmap 7.991 ( https://nmap.org ) at 2026-10-21 00:37 -0400\nNmap scan report for 10.64.0.11\nHost is up (0.00037s latency).\n\nPORT     STATE  SERVICE\n21/tcp   open   ftp\n22/tcp   open   ssh\n23/tcp   closed telnet\n24/tcp   closed priv-mail\n25/tcp   closed smtp\n80/tcp   open   http\n443/tcp  open   https\n8080/tcp open   http-proxy\n\nNmap scan report for 10.64.0.12\nHost is up (0.00035s latency).\n\nPORT     STATE  SERVICE\n21/tcp   open   ftp\n22/tcp   open   ssh\n23/tcp   closed telnet\n24/tcp   closed priv-mail\n25/tcp   closed smtp\n80/tcp   open   http\n443/tcp  open   https\n8080/tcp open   http-proxy\n\nNmap scan report for 10.64.0.13\nHost is up (0.00042s latency).\n\nPORT     STATE  SERVICE\n21/tcp   open   ftp\n22/tcp   open   ssh\n23/tcp   closed telnet\n24/tcp   closed priv-mail\n25/tcp   closed smtp\n80/tcp   open   http\n443/tcp  open   https\n8080/tcp open   http-proxy\n\nNmap done: 3 IP addresses (3 hosts up) scanned in 24.05 seconds\n",
+  "stderr": "Warning: --min-parallelism and --max-parallelism are ignored with --scan-delay.\n"
+}

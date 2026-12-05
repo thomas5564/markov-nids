@@ -1,0 +1,18 @@
+{
+  "network": "network_b",
+  "role": "evaluation",
+  "run_id": "b-fresh-evaluation-002",
+  "controlled_lab_capture": true,
+  "capture_start": 1793069961.131066,
+  "capture_end": 1793070835.370197,
+  "pcap": "capture.sorted.pcap",
+  "pcap_sha256": "1c7343ffcbe04c82b67e5127a5473a09dd82adbe7167854a2888eb9eea36b7e8",
+  "benign_only": false,
+  "scan_metadata": [
+    "../scan-1.json",
+    "../scan-2.json",
+    "../scan-3.json",
+    "../scan-4.json",
+    "../scan-5.json"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "analysis_type": "User-requested balanced-sampling diagnostic on existing captures; not a fresh holdout",
+  "new_collection_performed": false,
+  "new_schedule": "Future adaptation only:2100 seconds,35 scans,60-second spacing",
+  "config_sha256": "0c7f1250386083b4be38af9635e65f29d9d4b9e5a255e00780db5f2d10d8c7a4",
+  "sampling": "Unique class-balanced subsets, same seed and rows for both variants; evaluation distribution untouched"
+}

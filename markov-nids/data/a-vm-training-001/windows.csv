@@ -1,0 +1,4 @@
+window_start,window_end,connection_attempt_count,distinct_destination_port_count,completed_handshake_count,rejected_attempt_count
+1792603210.0,1792603220.0,105,3,105,0
+1792603220.0,1792603230.0,7,3,6,1
+1792603230.0,1792603240.0,104,5,103,1

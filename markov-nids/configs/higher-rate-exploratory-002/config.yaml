@@ -1,0 +1,185 @@
+reference:
+  target_subnet: null
+  datasets:
+    network_a: CICIDS2017 Monday
+    network_b: CTU-IDSEVAL-6 benign user traffic
+  generator_overrides:
+    network_b:
+      connection_rate_per_second: 1.0
+      window_state_probabilities:
+        quiet: 0.25
+        normal: 0.5
+        busy: 0.25
+      window_rate_multipliers:
+        quiet: 0.2
+        normal: 1.0
+        busy: 1.8
+network:
+  client_address: 10.63.0.2/24
+  gateway_client_address: 10.63.0.1/24
+  gateway_protected_address: 10.64.0.1/24
+  server_addresses:
+  - 10.64.0.11/24
+  - 10.64.0.12/24
+  - 10.64.0.13/24
+  mac_client_subnet: 192.168.64.0/24
+  network_a_uplink_root_address: 169.254.63.1/30
+  network_a_uplink_gateway_address: 169.254.63.2/30
+  network_b_uplink_root_address: 169.254.63.5/30
+  network_b_uplink_gateway_address: 169.254.63.6/30
+  server_ports:
+  - 21
+  - 22
+  - 80
+  - 443
+  - 8080
+  closed_server_ports:
+  - 23
+  - 25
+  connect_timeout_seconds: 3
+capture:
+  interface: uplink0
+  window_seconds: 10
+  flow_timeout_seconds: 120
+traffic:
+  status_interval_seconds: 10
+  max_concurrent_connections: 256
+  metadata_directory: data/processed
+  profiles:
+    network_a:
+      profile_name: network_a
+      num_clients: 1
+      connection_rate_per_second: 4.539558256023195
+      avg_connection_duration_seconds: 40.05395571967146
+      rejection_probability: 0.007175043851690558
+      window_state_probabilities:
+        quiet: 0.34397528321318227
+        normal: 0.325437693099897
+        busy: 0.3305870236869207
+      window_rate_multipliers:
+        quiet: 0.09733262232962737
+        normal: 0.5644288752076637
+        busy: 2.368010528275024
+      window_port_pools:
+        quiet:
+        - 21
+        - 22
+        - 80
+        - 443
+        - 8080
+        normal:
+        - 21
+        - 22
+        - 80
+        - 443
+        - 8080
+        busy:
+        - 21
+        - 22
+        - 80
+        - 443
+        - 8080
+      port_distribution:
+        21: 0.0035322364674557124
+        22: 0.008111061517861265
+        80: 0.2625244332261093
+        443: 0.7252858879842397
+        8080: 0.0005463808043341081
+      protocol_mix:
+        tcp: 1.0
+      target_subnet: 10.64.0.0/24
+      seed: 101
+    network_b:
+      profile_name: network_b
+      num_clients: 1
+      connection_rate_per_second: 1.0
+      avg_connection_duration_seconds: 71.14933192545713
+      rejection_probability: 0.00784313725490196
+      window_state_probabilities:
+        quiet: 0.25
+        normal: 0.5
+        busy: 0.25
+      window_rate_multipliers:
+        quiet: 0.2
+        normal: 1.0
+        busy: 1.8
+      window_port_pools:
+        quiet:
+        - 80
+        - 443
+        normal:
+        - 80
+        - 443
+        busy:
+        - 80
+        - 443
+      port_distribution:
+        80: 0.13071895424836602
+        443: 0.869281045751634
+      protocol_mix:
+        tcp: 1.0
+      target_subnet: 10.64.0.0/24
+      seed: 202
+classifier:
+  hidden_layer_sizes:
+  - 32
+  - 16
+  activation: relu
+  epochs: 2000
+  batch_size: 32
+  learning_rate: 0.01
+  alpha: 0.0001
+  seed: 631
+  threshold: 0.5
+  adaptation_fractions:
+  - 0.0
+  - 0.01
+  - 0.05
+  - 0.1
+  - 0.25
+  finetune_epochs: 5
+  finetune_learning_rate_multiplier: 10.0
+markov:
+  alpha: 1.0
+  first_window_policy: uniform
+scan:
+  ports: 1-1024,8080
+  delay_milliseconds: 100
+  max_retries: 0
+  timeout_seconds: 900
+scan_profiles:
+  low_intensity:
+    ports: 21-25,80,443,8080
+    delay_milliseconds: 3000
+    max_retries: 0
+    timeout_seconds: 300
+collection:
+  duration_seconds: 600
+  scan_offsets_seconds:
+  - 30
+  - 150
+  - 270
+  - 390
+  - 510
+  scan_profile: low_intensity
+  capture_ready_timeout_seconds: 10
+  poll_seconds: 0.5
+  max_clock_error_seconds: 0.1
+  max_drain_seconds: 600
+  role_overrides:
+    adaptation:
+      duration_seconds: 2100
+      scan_start_seconds: 30
+      scan_interval_seconds: 60
+      scan_end_padding_seconds: 30
+  label_policy: scan_syn
+experiment:
+  name: higher-rate-exploratory-002
+  purpose: User-requested fine-tuning rate 0.1 on already inspected B evaluations;
+    exploratory sensitivity diagnostic
+finetuning:
+  sampling: balanced
+  exploratory: true
+packet_labeling:
+  anchor_port: 24
+  match_tolerance_seconds: 0.1

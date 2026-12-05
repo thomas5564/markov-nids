@@ -1,0 +1,37 @@
+{
+  "status": "exploratory",
+  "protocol": "Shared benign calibration. For each network one benign calibration capture supplies both the count scaling z = (x - mean_benign) / max(sd_benign, 1) and the 81-state add-one-smoothed Markov matrix (the existing a-vm-markov-001 / b-vm-markov-001, estimated from the same captures). Both MLPs use the same count scaling; the enhanced MLP keeps the original H = 1 Markov feature. All other settings, data, captures and thresholds unchanged. B evaluation captures were already inspected. Markov feature: sum of the last 3 window scores (H = 3; H = 1 is the original). Fine-tuning at learning-rate multipliers 0.1 (protocol), 1.0 and 10.0, as in higher-rate-exploratory-001/002. The MLP's internal A-fitted StandardScaler is replaced by an identity: counts enter as calibration z-scores only and the Markov feature enters raw. Fine-tuning rows are contiguous balanced blocks (sampling: contiguous_balanced, seed 631), as in shared-calibration-direct-contiguous-001. Otherwise identical to shared-calibration-direct-h3-001.",
+  "sd_floor_rationale": "Heuristic fixed before running: counts are integers, so one event is never worth more than one standard deviation. Not tuned on evaluation captures.",
+  "config_sha256": "11aa1ad9e90cfb6d23d2368bedecda22cd9a6ac235831b540bc0ddfd7081c962",
+  "b_sessions": [
+    "b-balanced-adaptation-002",
+    "b-fresh-evaluation-001",
+    "b-fresh-evaluation-002",
+    "b-fresh-evaluation-003"
+  ],
+  "fixed_artifact_sha256": {
+    "experiments/results/a-training-repair-001/a-training-packet-labels.json": "51cbdf80261d49d1dea219081e2284985e136453309a43b0e16d47fe124e3fa5",
+    "experiments/results/a-training-repair-001/a-training-packet-labels-augmented.json": "c69f370577c7a4460fc1c637f511886303746d0a1116793238ca719c27d7d6ec",
+    "data/a-vm-calibration-001/finalized/dataset.json": "fa808f0bd30655be6413f9ea9ae2b47817fc60b34d65cda5ed786402bd25463f",
+    "data/b-vm-calibration-001/finalized/dataset.json": "915f947c110807bf34e41b4113e256f732847ba4d17ad695e2d70e562b1e8d25",
+    "experiments/results/fresh-b-replication-001/metrics.csv": "aac99747cbb8461b7c1ad51468b5d6abd436beab1ff62d1b9698f813fa01db21",
+    "experiments/results/a-training-repair-001/a-repaired-baseline.joblib": "0fb04f659aaf89c6c7fd3f5b3e2dddff8d4c3fc5397aa404320ca616ba9eb190",
+    "experiments/results/a-training-repair-001/a-repaired-enhanced.joblib": "53944a03fd013c7b014aa523e51ad71e7b28d89447a19aa5f533097cfe28de5f",
+    "models/artifacts/b-vm-markov-001.json": "dbc517633405dde84d9db72d98ef8f4d1a8ebcc14b2f1060adc37d146c38c7be",
+    "experiments/results/fresh-b-replication-001/b-balanced-adaptation-002-augmented.json": "477a4adb7c2146888de914e9eba2a36fbb4b0b8d0cf6520a7ed09ec3c558b7e9",
+    "experiments/results/fresh-b-replication-001/b-fresh-evaluation-001-augmented.json": "d8a3de31305c5bfe90b4d91f53730fc2d42e314571aa8a827ca35aad577c3c55",
+    "experiments/results/fresh-b-replication-001/b-fresh-evaluation-002-augmented.json": "de52a10979d5ff369dd1503b92dc5e4c958ca6d278b27babe18b4552469602bf",
+    "experiments/results/fresh-b-replication-001/b-fresh-evaluation-003-augmented.json": "fb16f358b95b1134c40f2ab21932d4c54cf0c77d7f2a2674c9abf188b67f06fd",
+    "models/artifacts/a-vm-markov-001.json": "b8f5b1912dbf6f189144f3f2d32183abb8633eec89972fa91f423be143bcc81a",
+    "experiments/results/markov-rolling-sum-3w-exploratory-001/a-training-augmented.json": "70ed790f08cc330fcdacbdcb1d77930f916061da1c6224c4afece81b645a87ca",
+    "experiments/results/markov-rolling-sum-3w-exploratory-001/metrics.csv": "23f31889ea142731579b4943d24f9e44d3c1f89fb2d635ecffbe158975211311",
+    "experiments/results/markov-rolling-sum-3w-exploratory-001/b-balanced-adaptation-002-augmented.json": "92f217cabae7d8404bca87f4a7840a60dad6181cfd3a6d605203021591a18d27",
+    "experiments/results/markov-rolling-sum-3w-exploratory-001/b-fresh-evaluation-001-augmented.json": "6cc10df3da3171b8c33080c373684a787a2497bfa7f94d749cfb43c6b8978442",
+    "experiments/results/markov-rolling-sum-3w-exploratory-001/b-fresh-evaluation-002-augmented.json": "c3f678a9383e8c252f2465b3894124a039b86efd3636f65440ee94246add16ce",
+    "experiments/results/markov-rolling-sum-3w-exploratory-001/b-fresh-evaluation-003-augmented.json": "70c176701138c6113682513ad5f149c05f3de4b7d6208182a66cdd8d1971f3b8"
+  },
+  "score_history_windows": 3,
+  "a_augmented": "experiments/results/markov-rolling-sum-3w-exploratory-001/a-training-augmented.json",
+  "b_augmented_dir": "experiments/results/markov-rolling-sum-3w-exploratory-001",
+  "a_fixed_metrics": "experiments/results/markov-rolling-sum-3w-exploratory-001/metrics.csv"
+}

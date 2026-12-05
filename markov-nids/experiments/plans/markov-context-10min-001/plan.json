@@ -1,0 +1,18 @@
+{
+  "status": "exploratory",
+  "protocol": "Same as fresh-b-replication-001 except both Markov models are fit on only the last 60 calibration windows (10 minutes). B evaluation captures were already inspected, so results are exploratory and do not replace the primary results.",
+  "base_plan": "experiments/plans/fresh-b-replication-001/plan.json",
+  "base_plan_sha256": "839d10c6336acf734c2c16bf15c005a032f1a291055c97979a1751dad1768c17",
+  "config_sha256": "b4a01e43584c49f0096a7d5a29e820b5a18faac7f98ebc7fddfc8acddd22d1a1",
+  "calibration_manifests": {
+    "network_a": "data/a-vm-calibration-001/finalized/dataset.json",
+    "network_b": "data/b-vm-calibration-001/finalized/dataset.json"
+  },
+  "a_training_manifest": "experiments/results/a-training-repair-001/a-training-packet-labels.json",
+  "fixed_artifact_sha256": {
+    "experiments/results/a-training-repair-001/a-repaired-baseline.joblib": "0fb04f659aaf89c6c7fd3f5b3e2dddff8d4c3fc5397aa404320ca616ba9eb190",
+    "experiments/results/a-training-repair-001/a-training-packet-labels.json": "51cbdf80261d49d1dea219081e2284985e136453309a43b0e16d47fe124e3fa5",
+    "data/a-vm-calibration-001/finalized/dataset.json": "fa808f0bd30655be6413f9ea9ae2b47817fc60b34d65cda5ed786402bd25463f",
+    "data/b-vm-calibration-001/finalized/dataset.json": "915f947c110807bf34e41b4113e256f732847ba4d17ad695e2d70e562b1e8d25"
+  }
+}

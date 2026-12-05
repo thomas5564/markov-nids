@@ -1,0 +1,32 @@
+{
+  "network": "network_b",
+  "role": "evaluation",
+  "run_ids": [
+    "b-lowintensity-evaluation-001"
+  ],
+  "csv": "b-lowintensity-evaluation-001-packetlabels.csv",
+  "sha256": "1e77ee1a6976ef7b871eadcf00f32445391cabce72a7cd51ae0630f368fe7e56",
+  "pcap": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/b-lowintensity-evaluation-001.pcap",
+  "pcap_sha256": "1e48d6fd8180e3b00794f0f4fe163298eb9d2f3728e89e4d15f946ef6724e7fd",
+  "source_windows": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/b-lowintensity-evaluation-001-windows.csv",
+  "source_windows_sha256": "8e1cedf8ffe3496b181f68429d385aaa9fdbd8c9cb1f6abb7ce232f4d152ed01",
+  "packet_audit": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/b-lowintensity-evaluation-001-pcap-audit.json",
+  "packet_audit_sha256": "5d10fefbc7f7296cb8883a23707d808e771aa06b3b7534a2b06f6de54c8e224c",
+  "prior_evaluation": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/evaluation/results/b-lowintensity-evaluation-001-matched-A-exploratory.json",
+  "prior_evaluation_sha256": "5935cb731ec9f77125faff0929a74f1be7b39e601af6736244e700195cf6d6d8",
+  "label_policy": "Half-open overlap with first-to-last scan-exclusive SYN anchors; end extended by 1 microsecond to include last SYN.",
+  "selection_policy": "All interior capture windows; exclude first and last potentially partial windows; retain trailing idle windows.",
+  "scan_interval": [
+    1792557425.968113,
+    1792557447.001437
+  ],
+  "provenance_status": "exploratory_packet_anchored_reused_evaluation",
+  "limitations": [
+    "Reused B capture already inspected before A low-intensity training: exploratory, not a fresh confirmatory holdout.",
+    "A training and B evaluation each contain one low-intensity scan with three correlated positive windows.",
+    "No model hyperparameters or thresholds changed; training itself was a follow-up motivated by earlier evaluation results.",
+    "Process-clock alignment unresolved; packet-anchored labels used consistently.",
+    "B evaluation contains trailing idle/drain windows whereas A training selected full generation windows only."
+  ],
+  "created_at_utc": "2026-10-21T17:04:30.321221+00:00"
+}

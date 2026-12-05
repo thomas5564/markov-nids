@@ -1,0 +1,179 @@
+{
+  "network": "network_b",
+  "role": "adaptation",
+  "run_ids": [
+    "b-balanced-adaptation-002"
+  ],
+  "csv": "b-balanced-adaptation-002-augmented.csv",
+  "sha256": "23eff355d908334440ac20edb663711c62c89a50aa9fe8018a7c1be2dcc5bba3",
+  "source_windows": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/finalized/windows.csv",
+  "source_windows_sha256": "fa070e9425d74b738f81a4503e4c0d57b15c502c66d21ef3734b2a64844c6be6",
+  "session": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/finalized/capture-session.json",
+  "session_sha256": "8f4c7cfffdd9e94c516e501e4836c53d3d2a9e8fb3926d5c9dd9c3f5146c07dc",
+  "pcap": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/finalized/capture.sorted.pcap",
+  "pcap_sha256": "c6a794ec25eff4b4fc48324df57763827f9c46052f1270bb476c41c9441f3928",
+  "scan_metadata": [
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-1.json",
+      "sha256": "89cbf847b3963febfa7cbde2038deba947be643fa5334a5098756dfe8334390a"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-2.json",
+      "sha256": "8541e915fc779fff925f12916dc3f093854a0340e698938c72bd53568af962f8"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-3.json",
+      "sha256": "ab6258562860e2b183818cc72671753753ec78dd3260fad2a6a6dd68461a5de6"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-4.json",
+      "sha256": "1bf302e51e326f51e40c9c6346f00ab24b093f8a2c794f72d99a5487acfa7a16"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-5.json",
+      "sha256": "6c337eb27c21c6767bb1e939555f167131c9416e04b7909eed0e71e8b50baccf"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-6.json",
+      "sha256": "9e6284192101859663a365dfdf0b71f7d6c27f2391690b9a7927f8342a136482"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-7.json",
+      "sha256": "1ae39035e82cafba3a421127a8b879f517406f4b9f5ce4dcd8b5d4cc75f63983"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-8.json",
+      "sha256": "a02cf45a3ab1cd4e2c5f386d4c4228738b10b07eb8db9396bf789ab97c9b828f"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-9.json",
+      "sha256": "18b7bef1535c59822f2146f22a67e4d6f6ba261712e4cd7b2f20050d9041c02f"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-10.json",
+      "sha256": "8affc13148c2eec8057f8f710fd66c6fa6148191168ee4d25e82613d8a4f8fe1"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-11.json",
+      "sha256": "545803b2a03a0bc09d151881588c623f7a1a652615689d339292fff7937aab3c"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-12.json",
+      "sha256": "16f64608b4c501e57a5a1334b08af1b43f4a684e740ce7d0ce120f1dbf9bf743"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-13.json",
+      "sha256": "a592a6687e714409da7f0ad18146f5bffa7dd0a77560e8dd679bb49810113bba"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-14.json",
+      "sha256": "f1e6498f2510ad6826f77d996fa5c35eab59ce48ba4e34222e1c543c88678442"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-15.json",
+      "sha256": "d10ff905389a5fb94c66fb6bf448160d8f0abea6e54e3f7c71d92959621287dc"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-16.json",
+      "sha256": "a221302ca8d6110530c8178f0ac00343a6c578dc14292992a52b23c1ff04306e"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-17.json",
+      "sha256": "a458e2270d2a8cb1409a131af2a4ab722a12f532fb62c853f0d821188a0d6fd3"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-18.json",
+      "sha256": "c432074d15e8c6bd0536715eefc9e6978dc10d16923ed9764fcd3bb35a08d71f"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-19.json",
+      "sha256": "1ed6f4c10e8a511c73e6d4b7c923556b92762779c96d5a5cc6ea18591ff3652b"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-20.json",
+      "sha256": "b5c8042df82315deb90e723f6ccfbea0b1a19be8fb360e6c9e5f8043c420dfb2"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-21.json",
+      "sha256": "481af1ddbd73e4bfd7d7225609a46e88451f1ed4e3619daf5799333cefb50476"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-22.json",
+      "sha256": "db6abb3e010667f0844df1963f554d45c8abc79b225dfbecc7c87820cfca199e"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-23.json",
+      "sha256": "7edff5323baf2c96034e75a59d052e8c240db2fd5288094ae14f1109caff94df"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-24.json",
+      "sha256": "7780974770b5b6eeb14e9fa9c2433dfacafdf83a1c3643ae311c68010af1013a"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-25.json",
+      "sha256": "5b7a0d3b4c1710706264fb37c9ba936fbc45fd90d418f34b828f9b49bd3a88b0"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-26.json",
+      "sha256": "cfcea38111bb189e6e4d050852bc03a4fc5f7453df871df0735d24dcc15e2513"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-27.json",
+      "sha256": "5612616d12c74d5ef3079bfc7afc64680f5a8580ab9a609166c170723452a7df"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-28.json",
+      "sha256": "893aa2eba1f446216f347a09bbd664836edee57775e00f2e1f6649c06aafc9ca"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-29.json",
+      "sha256": "ad79950df9f154cf356cb07ff6ceb1191a1ab8b6f36b3201ace0d013e6082e78"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-30.json",
+      "sha256": "b8f72c1f293656d7d4e3ec1925e2a5f0a64333c0bc653133678e428323f451e2"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-31.json",
+      "sha256": "55acab1c98c17ef2c44f507e266073918fd92394a17ecde41523c4e8a7ccd736"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-32.json",
+      "sha256": "53c71346e6863a6a7cb68da95bb6ad8bda800947d6279a7645dc3ada236c4121"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-33.json",
+      "sha256": "2ef0a7af56e1bc5481a28af61f6737df7ae808527c3cb22fc89cb19e3096f5c7"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-34.json",
+      "sha256": "a7e23c1ce13646cbd50bf2a222f69ed704ec5a9bdabb091f7a87dd89abb075b2"
+    },
+    {
+      "path": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/scan-35.json",
+      "sha256": "1de7844892e0983b4ca1e51a4ef7df449da9fdf573f2dc9efc42a6fdadfb4b12"
+    }
+  ],
+  "config_sha256": "0c7f1250386083b4be38af9635e65f29d9d4b9e5a255e00780db5f2d10d8c7a4",
+  "label_policy": "window contains a protocol-attributed scan SYN",
+  "partial_edge_windows_dropped": 2,
+  "rows": 246,
+  "positive_windows": 105,
+  "original_pcap": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/capture.pcap",
+  "original_pcap_sha256": "b9613bae8bed9299b436b4da798200d89eba841bd29fbbfe00001149635fdfca",
+  "ordering_audit_sha256": "42956e3ba3e37a40d3895a4e05a30a3b698fcecafbc85f551268f0db3062e7bd",
+  "acquisition_clock_sha256": "d42e70ede704eee91e84dea08f3bc11e244f4069e839221fa3b97f312ca02911",
+  "original_manifest": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/finalized/dataset.json",
+  "original_manifest_sha256": "56e5b9d7521585c6edeb1ca0d5903a32f4dbcbdbd84bde2d69b70d4eaafe26ef",
+  "packet_label_audit": "/home/thomas/markov-nids/data/collections/b-balanced-adaptation-002/finalized/packet-dataset-packet-audit.json",
+  "packet_label_audit_sha256": "091753d888cc3080b5ba033eafb642504e2d5304fccf5607992c1c2ea3197b83",
+  "source_manifest": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/b-balanced-adaptation-002/finalized/packet-dataset.json",
+  "source_manifest_sha256": "9a81c2ff5ee213406ab581014843df2d4bdae35eb25b74c962f13ce86176d751",
+  "markov_calibration_manifest": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/b-vm-calibration-001/finalized/dataset.json",
+  "markov_artifact": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/models/artifacts/b-vm-markov-001.json",
+  "markov_artifact_sha256": "dbc517633405dde84d9db72d98ef8f4d1a8ebcc14b2f1060adc37d146c38c7be",
+  "first_window_policy": "uniform",
+  "created_at_utc": "2026-12-01T06:26:13.033777+00:00",
+  "markov_history_windows": 3,
+  "markov_history_aggregate": "sum"
+}

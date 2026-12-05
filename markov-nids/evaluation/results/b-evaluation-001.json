@@ -1,0 +1,187 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-10-21T04:29:03.608419+00:00",
+  "experiment": "A-trained MLPs on scaled B; zero-shot",
+  "dataset": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/b-evaluation-001-enhanced.json",
+  "dataset_sha256": "a3c0aca937458084eb19cf8ca8da2bd31e022d873b0fd36035a839d65206c44f",
+  "source_manifest": {
+    "network": "network_b",
+    "role": "evaluation",
+    "run_ids": [
+      "b-evaluation-001"
+    ],
+    "csv": "b-evaluation-001.csv",
+    "sha256": "dc1816384eb8a926c2740f97cb1c4d02918bf80a221888e563e4436db3ce58ea",
+    "source_windows": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/b-evaluation-001-windows.csv",
+    "source_windows_sha256": "2dc88d00d07ad3f0f7820e9d4157084651fc927b6029f7f3f90420fa7c368ff4",
+    "generator_metadata": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/network_b-benign-run-1792555750-1792556732666472000.json",
+    "generator_metadata_sha256": "a61687b63e83b9b46efa33bac87a0a368754ed33f06608c992c66edb4d2f7786",
+    "scan_metadata": [
+      {
+        "path": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/b-evaluation-001-scan1.json",
+        "sha256": "1c44db22e5eb0c7bd6f5d400427c5c0acf8817b55fb47d0cf7fe031e218c56e9"
+      }
+    ],
+    "config_sha256": "0df2a0da6c067d85143b856dddf52277a4b38ec806b3ffa2cb4c3f66af32ed03",
+    "effective_profile": {
+      "avg_connection_duration_seconds": 71.14933192545713,
+      "closed_ports": [
+        23,
+        25
+      ],
+      "connection_rate_per_second": 1.0,
+      "num_clients": 1,
+      "port_distribution": {
+        "80": 0.13071895424836602,
+        "443": 0.869281045751634
+      },
+      "profile_name": "network_b",
+      "protocol_mix": {
+        "tcp": 1.0
+      },
+      "rejection_probability": 0.00784313725490196,
+      "seed": 2201,
+      "target_subnet": "10.64.0.0/24",
+      "window_port_pools": {
+        "busy": [
+          80,
+          443
+        ],
+        "normal": [
+          80,
+          443
+        ],
+        "quiet": [
+          80,
+          443
+        ]
+      },
+      "window_rate_multipliers": {
+        "busy": 1.8,
+        "normal": 1.0,
+        "quiet": 0.2
+      },
+      "window_state_probabilities": {
+        "busy": 0.25,
+        "normal": 0.5,
+        "quiet": 0.25
+      }
+    },
+    "selected_interval": {
+      "start": 1792555750.0,
+      "end": 1792556350.0,
+      "policy": "600-second generation interval, excluding trailing drain/idle windows"
+    },
+    "label_policy": "half-open scan process interval overlap",
+    "positive_windows": 11,
+    "excluded_windows": 38,
+    "provenance_limitations": [
+      "Single evaluation capture and one scan; 11 positive windows are correlated, not 11 independent attacks.",
+      "Raw PCAP remains on Ubuntu; packet contents and capture hash were not independently verified on this Mac.",
+      "Ground truth is scan-process interval overlap, assuming aligned clocks, complete scan metadata, and no unrelated attacks.",
+      "First selected window coverage relies on capture-before-generation workflow; no raw packet start inspected here.",
+      "Initial small calibration and training runs; results do not establish generalization across captures or networks."
+    ],
+    "created_at_utc": "2026-10-21T04:29:03.604213+00:00"
+  },
+  "rows": 60,
+  "class_counts": {
+    "benign": 49,
+    "scan": 11
+  },
+  "markov_model": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/models/artifacts/b-markov-calibration-002.json",
+  "markov_model_sha256": "9c98c5168b6393410e306a05d64f9171636502598d2201020084f81f66e25b6f",
+  "results": {
+    "baseline": {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "confusion": {
+        "true_positive": 11,
+        "false_positive": 0,
+        "true_negative": 49,
+        "false_negative": 0
+      },
+      "model": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/models/artifacts/a-training-002-baseline.joblib",
+      "model_sha256": "b6b51b80254c6b699008deea45a587e2afed097e355372053cf29c992d95383b",
+      "metadata_sha256": "fda94eb7e834feee6c5f36b40eae3b3f704641cba3814d92ddc476e2d8d0831b",
+      "settings": {
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "activation": "relu",
+        "epochs": 50,
+        "batch_size": 32,
+        "learning_rate": 0.01,
+        "alpha": 0.0001,
+        "seed": 631,
+        "threshold": 0.5,
+        "adaptation_fractions": [
+          0.0,
+          0.01,
+          0.05,
+          0.1,
+          0.25
+        ],
+        "finetune_epochs": 5,
+        "finetune_learning_rate_multiplier": 0.1
+      },
+      "scaler_origin": "Network A training only; saved scaler used unchanged",
+      "training_manifest_sha256": "ea6168913f1b0545debc9c5e6a97c6ded433a1b3546202fbcee4f2c65d3f2cac"
+    },
+    "enhanced": {
+      "f1": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "confusion": {
+        "true_positive": 11,
+        "false_positive": 0,
+        "true_negative": 49,
+        "false_negative": 0
+      },
+      "model": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/models/artifacts/a-training-002-enhanced.joblib",
+      "model_sha256": "4e8ea9af1b19e586fda5ba82796d5c08c2fc7a313574eb7ba223f1ef2511c5c8",
+      "metadata_sha256": "65196c7602706ce938dcb6d3e820a9b61e0cbeb984dce00682a32af09f22f5d2",
+      "settings": {
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "activation": "relu",
+        "epochs": 50,
+        "batch_size": 32,
+        "learning_rate": 0.01,
+        "alpha": 0.0001,
+        "seed": 631,
+        "threshold": 0.5,
+        "adaptation_fractions": [
+          0.0,
+          0.01,
+          0.05,
+          0.1,
+          0.25
+        ],
+        "finetune_epochs": 5,
+        "finetune_learning_rate_multiplier": 0.1
+      },
+      "scaler_origin": "Network A training only; saved scaler used unchanged",
+      "training_manifest_sha256": "ea6168913f1b0545debc9c5e6a97c6ded433a1b3546202fbcee4f2c65d3f2cac"
+    }
+  },
+  "protocol": "No classifier fitting, scaler fitting, fine-tuning, threshold changes, or parameter selection on evaluation data.",
+  "versions": {
+    "numpy": "2.5.4",
+    "sklearn": "1.9.1"
+  },
+  "limitations": [
+    "Single evaluation capture and one scan; 11 positive windows are correlated, not 11 independent attacks.",
+    "Raw PCAP remains on Ubuntu; packet contents and capture hash were not independently verified on this Mac.",
+    "Ground truth is scan-process interval overlap, assuming aligned clocks, complete scan metadata, and no unrelated attacks.",
+    "First selected window coverage relies on capture-before-generation workflow; no raw packet start inspected here.",
+    "Initial small calibration and training runs; results do not establish generalization across captures or networks."
+  ],
+  "f1_difference_enhanced_minus_baseline": 0.0,
+  "predictions_sha256": "550ff7633f60a5a65ad2a11b0a5aefdd1dd8725e119c81c9056b91ea6dabd63d",
+  "saved_model_artifacts_unchanged": true
+}

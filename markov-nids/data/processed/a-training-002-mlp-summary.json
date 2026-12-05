@@ -1,0 +1,52 @@
+{
+  "dataset": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/a-training-002-enhanced.json",
+  "manifest_sha256": "ea6168913f1b0545debc9c5e6a97c6ded433a1b3546202fbcee4f2c65d3f2cac",
+  "training_rows": 60,
+  "class_counts": {
+    "0": 49,
+    "1": 11
+  },
+  "settings": {
+    "hidden_layer_sizes": [
+      32,
+      16
+    ],
+    "activation": "relu",
+    "epochs": 50,
+    "batch_size": 32,
+    "learning_rate": 0.01,
+    "alpha": 0.0001,
+    "seed": 631,
+    "threshold": 0.5,
+    "adaptation_fractions": [
+      0.0,
+      0.01,
+      0.05,
+      0.1,
+      0.25
+    ],
+    "finetune_epochs": 5,
+    "finetune_learning_rate_multiplier": 0.1
+  },
+  "artifacts": {
+    "baseline": {
+      "path": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/models/artifacts/a-training-002-baseline.joblib",
+      "sha256": "b6b51b80254c6b699008deea45a587e2afed097e355372053cf29c992d95383b",
+      "training_metrics": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "enhanced": {
+      "path": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/models/artifacts/a-training-002-enhanced.joblib",
+      "sha256": "4e8ea9af1b19e586fda5ba82796d5c08c2fc7a313574eb7ba223f1ef2511c5c8",
+      "training_metrics": {
+        "f1": 1.0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    }
+  },
+  "note": "Training diagnostics only. No held-out evaluation, model selection or fine-tuning performed."
+}

@@ -1,0 +1,9 @@
+{
+  "analysis_type": "Reanalysis of already inspected B capture; not a fresh holdout",
+  "model_selection": "2000 epochs fixed by A-only blocked validation before this rerun",
+  "label_policy": "window contains at least one protocol-attributed scan SYN",
+  "matching_settings": "Same anchor24 and0.1-second tolerance fixed in configs/a-training-repair.yaml for A; no B parameter changes",
+  "old_models_comparison": "../vm-reanalysis-001-original-models/summary.json",
+  "fine_tuning": "Only the separate B adaptation run supplies updates; evaluation used only for reporting",
+  "prohibited_actions": "No threshold/seed/epoch changes against B scores; slides unchanged"
+}

@@ -1,0 +1,20 @@
+{
+  "status": "exploratory_not_confirmatory",
+  "evaluation_reused": true,
+  "evaluation_rows_and_labels_match_prior": true,
+  "zero_percent_metrics_match_prior": true,
+  "all_original_artifacts_unchanged": true,
+  "adapted_artifacts_reloaded_and_A_scalers_checked": true,
+  "limitations": [
+    "Adaptation clock has large changing Mac/VM discrepancy; packet-clock rate stability unverified.",
+    "Evaluation was previously inspected; no fresh confirmatory holdout.",
+    "Only four adaptation scans and one evaluation scan; three correlated evaluation positives.",
+    "1% subset contains a single benign row; all class counts reported, no rebalancing.",
+    "All fractions reported; no threshold, hyperparameter or sampling changes based on scores."
+  ],
+  "inputs": {
+    "adaptation_manifest_sha256": "2fa8511a84c1fbe88c28d41888458a0265df24ff84b2f00bf4998c2842b9f01b",
+    "evaluation_manifest_sha256": "8487d3b3a84df597a5dcc0beddde4bfd50c2eac2d40253f2d469013bfe50a6a8"
+  },
+  "summary_sha256": "0a1d7c8378f2e12cb659ab4cb0ef082ec24e74e2888840145d0da1883a98029b"
+}

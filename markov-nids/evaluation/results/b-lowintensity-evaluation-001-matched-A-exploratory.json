@@ -1,0 +1,110 @@
+{
+  "kind": "matched_low_intensity_reused_B_exploratory",
+  "created_at_utc": "2026-10-21T05:26:30.829379+00:00",
+  "rows": 103,
+  "class_counts": {
+    "benign": 100,
+    "scan": 3
+  },
+  "source_windows_sha256": "8e1cedf8ffe3496b181f68429d385aaa9fdbd8c9cb1f6abb7ce232f4d152ed01",
+  "pcap_sha256": "1e48d6fd8180e3b00794f0f4fe163298eb9d2f3728e89e4d15f946ef6724e7fd",
+  "packet_audit_sha256": "5d10fefbc7f7296cb8883a23707d808e771aa06b3b7534a2b06f6de54c8e224c",
+  "previous_evaluation_sha256": "cb310cc5b78ffc607f13bf43b913d687727302d84458a6d5fa77556ece6568f3",
+  "selection_policy": "All interior capture windows; exclude first and last potentially partial windows; retain trailing idle windows.",
+  "label_policy": "Half-open overlap with first-to-last scan-exclusive SYN anchors; end extended by 1 microsecond to include last SYN.",
+  "scan_interval": [
+    1792557425.968113,
+    1792557447.001437
+  ],
+  "markov_model_sha256": "9c98c5168b6393410e306a05d64f9171636502598d2201020084f81f66e25b6f",
+  "first_window_score": "log(81)",
+  "results": {
+    "baseline": {
+      "f1": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "confusion": {
+        "TP": 0,
+        "FP": 0,
+        "TN": 100,
+        "FN": 3
+      },
+      "model": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/models/artifacts/a-lowintensity-training-001-baseline.joblib",
+      "model_sha256": "5c66a6200bca3b8ea7d70d6b4d74bd5387a9e63bb44e2f71d4c1c36ab36119df",
+      "metadata_sha256": "3c7dc3bbdecc5d35633b4925812991ce2a4d2f098f1e3f0ee9cfb1c2f5e11183",
+      "settings": {
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "activation": "relu",
+        "epochs": 50,
+        "batch_size": 32,
+        "learning_rate": 0.01,
+        "alpha": 0.0001,
+        "seed": 631,
+        "threshold": 0.5,
+        "adaptation_fractions": [
+          0.0,
+          0.01,
+          0.05,
+          0.1,
+          0.25
+        ],
+        "finetune_epochs": 5,
+        "finetune_learning_rate_multiplier": 0.1
+      },
+      "training_manifest_sha256": "fd08faed4445a5782478fd34391370db4bb123f4dc9a205ecbf7c695a599e70f",
+      "scaler_origin": "Saved A low-intensity training scaler, unchanged"
+    },
+    "enhanced": {
+      "f1": 0.5,
+      "precision": 1.0,
+      "recall": 0.3333333333333333,
+      "confusion": {
+        "TP": 1,
+        "FP": 0,
+        "TN": 100,
+        "FN": 2
+      },
+      "model": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/models/artifacts/a-lowintensity-training-001-enhanced.joblib",
+      "model_sha256": "61038af7f731f1aaea8fc9d1f7868161525821db711ef352680c89ee5377102d",
+      "metadata_sha256": "fc17d88ebfd002a46c5015494376634a4a63374b7b92eabb1327aa5bc7f4e8c8",
+      "settings": {
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "activation": "relu",
+        "epochs": 50,
+        "batch_size": 32,
+        "learning_rate": 0.01,
+        "alpha": 0.0001,
+        "seed": 631,
+        "threshold": 0.5,
+        "adaptation_fractions": [
+          0.0,
+          0.01,
+          0.05,
+          0.1,
+          0.25
+        ],
+        "finetune_epochs": 5,
+        "finetune_learning_rate_multiplier": 0.1
+      },
+      "training_manifest_sha256": "fd08faed4445a5782478fd34391370db4bb123f4dc9a205ecbf7c695a599e70f",
+      "scaler_origin": "Saved A low-intensity training scaler, unchanged"
+    }
+  },
+  "protocol": "Identical B rows, packet-anchored labels and scores as the previous evaluation; no fitting, fine-tuning or threshold changes.",
+  "limitations": [
+    "Reused B capture already inspected before A low-intensity training: exploratory, not a fresh confirmatory holdout.",
+    "A training and B evaluation each contain one low-intensity scan with three correlated positive windows.",
+    "No model hyperparameters or thresholds changed; training itself was a follow-up motivated by earlier evaluation results.",
+    "Process-clock alignment unresolved; packet-anchored labels used consistently.",
+    "B evaluation contains trailing idle/drain windows whereas A training selected full generation windows only."
+  ],
+  "predictions_sha256": "8f4aae7d15f84d8a5f9221457acc20c9dacbc8d2ea246d3bf0f7daf43488785a",
+  "all_model_artifacts_unchanged": true,
+  "f1_difference_enhanced_minus_baseline": 0.5
+}

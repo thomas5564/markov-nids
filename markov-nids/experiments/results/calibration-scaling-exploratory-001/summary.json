@@ -1,0 +1,68 @@
+{
+  "created_at_utc": "2026-12-01T06:56:52.804860+00:00",
+  "status": "exploratory",
+  "config_sha256": "b72308a9ff35b58f33852cccb2d9b39296775ed3907daa191ca544933c2f955a",
+  "count_scaling": {
+    "network_a": {
+      "network": "network_a",
+      "features": [
+        "connection_attempt_count",
+        "distinct_destination_port_count",
+        "completed_handshake_count",
+        "rejected_attempt_count"
+      ],
+      "mean": [
+        34.92307692307692,
+        1.8717948717948718,
+        34.705128205128204,
+        0.21794871794871795
+      ],
+      "sd": [
+        42.219745420277675,
+        1.3714952943914183,
+        42.007663822871166,
+        0.5225047146747396
+      ],
+      "calibration_run_ids": [
+        "a-vm-calibration-001"
+      ],
+      "calibration_sha256": "075a90cbd0491dfed954bd3652ce0e92758c7f38a16329080d5488f128771c9d"
+    },
+    "network_b": {
+      "network": "network_b",
+      "features": [
+        "connection_attempt_count",
+        "distinct_destination_port_count",
+        "completed_handshake_count",
+        "rejected_attempt_count"
+      ],
+      "mean": [
+        6.480392156862745,
+        0.9901960784313726,
+        6.4411764705882355,
+        0.0392156862745098
+      ],
+      "sd": [
+        7.772160463962736,
+        0.9851355837731147,
+        7.7200700106189615,
+        0.1941077438551308
+      ],
+      "calibration_run_ids": [
+        "b-vm-calibration-001"
+      ],
+      "calibration_sha256": "e3583e2c358f124bf71d9be62991d077b2b5eab9ce3d28fc1a34509e40d6383d"
+    }
+  },
+  "a_training": [
+    "experiments/results/a-training-repair-001/a-training-packet-labels.json",
+    "experiments/results/a-training-repair-001/a-training-packet-labels-augmented.json"
+  ],
+  "b_sessions": [
+    "experiments/results/fresh-b-replication-001/b-balanced-adaptation-002-augmented.json",
+    "experiments/results/fresh-b-replication-001/b-fresh-evaluation-001-augmented.json",
+    "experiments/results/fresh-b-replication-001/b-fresh-evaluation-002-augmented.json",
+    "experiments/results/fresh-b-replication-001/b-fresh-evaluation-003-augmented.json"
+  ],
+  "note": "B evaluation captures were already inspected; do not select settings from these scores."
+}

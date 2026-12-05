@@ -1,0 +1,630 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-10-21T23:34:37.298872+00:00",
+  "seed": 631,
+  "config": {
+    "reference": {
+      "target_subnet": null,
+      "datasets": {
+        "network_a": "CICIDS2017 Monday",
+        "network_b": "CTU-IDSEVAL-6 benign user traffic"
+      },
+      "generator_overrides": {
+        "network_b": {
+          "connection_rate_per_second": 1.0,
+          "window_state_probabilities": {
+            "quiet": 0.25,
+            "normal": 0.5,
+            "busy": 0.25
+          },
+          "window_rate_multipliers": {
+            "quiet": 0.2,
+            "normal": 1.0,
+            "busy": 1.8
+          }
+        }
+      }
+    },
+    "network": {
+      "client_address": "10.63.0.2/24",
+      "gateway_client_address": "10.63.0.1/24",
+      "gateway_protected_address": "10.64.0.1/24",
+      "server_addresses": [
+        "10.64.0.11/24",
+        "10.64.0.12/24",
+        "10.64.0.13/24"
+      ],
+      "mac_client_subnet": "192.168.64.0/24",
+      "network_a_uplink_root_address": "169.254.63.1/30",
+      "network_a_uplink_gateway_address": "169.254.63.2/30",
+      "network_b_uplink_root_address": "169.254.63.5/30",
+      "network_b_uplink_gateway_address": "169.254.63.6/30",
+      "server_ports": [
+        21,
+        22,
+        80,
+        443,
+        8080
+      ],
+      "closed_server_ports": [
+        23,
+        25
+      ],
+      "connect_timeout_seconds": 3
+    },
+    "capture": {
+      "interface": "uplink0",
+      "window_seconds": 10,
+      "flow_timeout_seconds": 120
+    },
+    "traffic": {
+      "status_interval_seconds": 10,
+      "max_concurrent_connections": 256,
+      "metadata_directory": "data/processed",
+      "profiles": {
+        "network_a": {
+          "profile_name": "network_a",
+          "num_clients": 1,
+          "connection_rate_per_second": 4.539558256023195,
+          "avg_connection_duration_seconds": 40.05395571967146,
+          "rejection_probability": 0.007175043851690558,
+          "window_state_probabilities": {
+            "quiet": 0.34397528321318227,
+            "normal": 0.325437693099897,
+            "busy": 0.3305870236869207
+          },
+          "window_rate_multipliers": {
+            "quiet": 0.09733262232962737,
+            "normal": 0.5644288752076637,
+            "busy": 2.368010528275024
+          },
+          "window_port_pools": {
+            "quiet": [
+              21,
+              22,
+              80,
+              443,
+              8080
+            ],
+            "normal": [
+              21,
+              22,
+              80,
+              443,
+              8080
+            ],
+            "busy": [
+              21,
+              22,
+              80,
+              443,
+              8080
+            ]
+          },
+          "port_distribution": {
+            "21": 0.0035322364674557124,
+            "22": 0.008111061517861265,
+            "80": 0.2625244332261093,
+            "443": 0.7252858879842397,
+            "8080": 0.0005463808043341081
+          },
+          "protocol_mix": {
+            "tcp": 1.0
+          },
+          "target_subnet": "10.64.0.0/24",
+          "seed": 101
+        },
+        "network_b": {
+          "profile_name": "network_b",
+          "num_clients": 1,
+          "connection_rate_per_second": 1.0,
+          "avg_connection_duration_seconds": 71.14933192545713,
+          "rejection_probability": 0.00784313725490196,
+          "window_state_probabilities": {
+            "quiet": 0.25,
+            "normal": 0.5,
+            "busy": 0.25
+          },
+          "window_rate_multipliers": {
+            "quiet": 0.2,
+            "normal": 1.0,
+            "busy": 1.8
+          },
+          "window_port_pools": {
+            "quiet": [
+              80,
+              443
+            ],
+            "normal": [
+              80,
+              443
+            ],
+            "busy": [
+              80,
+              443
+            ]
+          },
+          "port_distribution": {
+            "80": 0.13071895424836602,
+            "443": 0.869281045751634
+          },
+          "protocol_mix": {
+            "tcp": 1.0
+          },
+          "target_subnet": "10.64.0.0/24",
+          "seed": 202
+        }
+      }
+    },
+    "classifier": {
+      "hidden_layer_sizes": [
+        32,
+        16
+      ],
+      "activation": "relu",
+      "epochs": 2000,
+      "batch_size": 32,
+      "learning_rate": 0.01,
+      "alpha": 0.0001,
+      "seed": 631,
+      "threshold": 0.5,
+      "adaptation_fractions": [
+        0.0,
+        0.01,
+        0.05,
+        0.1,
+        0.25
+      ],
+      "finetune_epochs": 5,
+      "finetune_learning_rate_multiplier": 0.1
+    },
+    "markov": {
+      "alpha": 1.0,
+      "first_window_policy": "uniform"
+    },
+    "scan": {
+      "ports": "1-1024,8080",
+      "delay_milliseconds": 100,
+      "max_retries": 0,
+      "timeout_seconds": 900
+    },
+    "scan_profiles": {
+      "low_intensity": {
+        "ports": "21-25,80,443,8080",
+        "delay_milliseconds": 3000,
+        "max_retries": 0,
+        "timeout_seconds": 300
+      }
+    },
+    "collection": {
+      "duration_seconds": 600,
+      "scan_offsets_seconds": [
+        30,
+        150,
+        270,
+        390,
+        510
+      ],
+      "scan_profile": "low_intensity",
+      "capture_ready_timeout_seconds": 10,
+      "poll_seconds": 0.5,
+      "max_clock_error_seconds": 0.1,
+      "max_drain_seconds": 600,
+      "role_overrides": {
+        "adaptation": {
+          "duration_seconds": 2100,
+          "scan_start_seconds": 30,
+          "scan_interval_seconds": 60,
+          "scan_end_padding_seconds": 30
+        }
+      },
+      "label_policy": "scan_syn"
+    },
+    "experiment": {
+      "name": "balanced-adaptation-v1",
+      "purpose": "Increased scan coverage and balanced few-shot subsets; evaluation distribution unchanged",
+      "status": "New protocol; do not pool with earlier random-subset results"
+    },
+    "finetuning": {
+      "sampling": "balanced"
+    },
+    "packet_labeling": {
+      "anchor_port": 24,
+      "match_tolerance_seconds": 0.1
+    }
+  },
+  "config_sha256": "0c7f1250386083b4be38af9635e65f29d9d4b9e5a255e00780db5f2d10d8c7a4",
+  "source_hashes": {
+    "experiments/results/a-training-repair-001/a-repaired-baseline.joblib": "0fb04f659aaf89c6c7fd3f5b3e2dddff8d4c3fc5397aa404320ca616ba9eb190",
+    "experiments/results/a-training-repair-001/a-repaired-enhanced.joblib": "53944a03fd013c7b014aa523e51ad71e7b28d89447a19aa5f533097cfe28de5f",
+    "data/processed/b-vm-adaptation-001-packet-labels-augmented.json": "be67bd400909b387d7ce2d4011090c0aad8347f83ed659dd619d73381c87f5d4",
+    "data/processed/b-vm-evaluation-001-packet-labels-augmented.json": "2ffcbf7bb5a51ef234e913e26ba8d5e94768d4392836c0c620527334aea87abc"
+  },
+  "adaptation_manifest": {
+    "network": "network_b",
+    "role": "adaptation",
+    "run_ids": [
+      "b-vm-adaptation-001"
+    ],
+    "csv": "b-vm-adaptation-001-packet-labels-augmented.csv",
+    "sha256": "00cffedc77450de1d4c63fdae59fe9964bbee02ecbc84f54587af884320b4817",
+    "source_windows": "/home/thomas/markov-nids/data/collections/b-vm-adaptation-001/finalized/windows.csv",
+    "source_windows_sha256": "0508717ae3560f1ede2166474f031d83e0c53812244fa9776e11ebb21274f695",
+    "session": "/home/thomas/markov-nids/data/collections/b-vm-adaptation-001/finalized/capture-session.json",
+    "session_sha256": "68ddffaf199faa0f77063d478c98512f0928844be0aa61dc9b9944777fc45560",
+    "pcap": "/home/thomas/markov-nids/data/collections/b-vm-adaptation-001/finalized/capture.sorted.pcap",
+    "pcap_sha256": "5877dc2fb74aca3079916900a9d0df1c5da60f9e8cb27087f1d985652de204e8",
+    "scan_metadata": [
+      {
+        "path": "/home/thomas/markov-nids/data/collections/b-vm-adaptation-001/scan-1.json",
+        "sha256": "98f02f455dca1dc9756d822ba496c6910b537be8aea641d6fa8d0bf326d28be2"
+      },
+      {
+        "path": "/home/thomas/markov-nids/data/collections/b-vm-adaptation-001/scan-2.json",
+        "sha256": "81ac9a0f575f16ed748580446dc8eb1bcd77941b86cfdaea40fa2ea6dea7de7b"
+      },
+      {
+        "path": "/home/thomas/markov-nids/data/collections/b-vm-adaptation-001/scan-3.json",
+        "sha256": "21d2b2e0f8467484f6338bf89b55d2db9bbaa22887046bddbedb582943a46650"
+      },
+      {
+        "path": "/home/thomas/markov-nids/data/collections/b-vm-adaptation-001/scan-4.json",
+        "sha256": "122c4cd813ad5ab4bb751aa13d46c05a4c2c1b204a0ebc55d8207dcd53ee8adc"
+      },
+      {
+        "path": "/home/thomas/markov-nids/data/collections/b-vm-adaptation-001/scan-5.json",
+        "sha256": "fb91a8908eb37c2399f6a6539e9bc1aee6259fdbabdc16bc80ee3904f04a0a3e"
+      }
+    ],
+    "config_sha256": "d2bdf731bdc1a8c8fe61d6276fbdad524cc0237573bdc74ca7e1d87461bbe7c7",
+    "label_policy": "window contains a protocol-attributed scan SYN",
+    "partial_edge_windows_dropped": 2,
+    "rows": 90,
+    "positive_windows": 15,
+    "original_pcap": "/home/thomas/markov-nids/data/collections/b-vm-adaptation-001/capture.pcap",
+    "original_pcap_sha256": "89b96f7355429ece46381713aaa1a8ab6731a94c16b55546234594532a60f257",
+    "ordering_audit_sha256": "b612d7230f442d3e83d715598ff749bb30bab31a487cf42b2b10ad4f8014a82a",
+    "acquisition_clock_sha256": "f6d0932ef4089aa95ca15fb8de6748b339781a4aed94b620bc671af56a35dad9",
+    "original_manifest": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/b-vm-adaptation-001/finalized/dataset.json",
+    "original_manifest_sha256": "cf1d575f8b25a16e8b4a96aced2d1aa6b7329d36926ac49923875c43f600831b",
+    "packet_label_audit": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/b-vm-adaptation-001-packet-labels-packet-audit.json",
+    "packet_label_audit_sha256": "1e45434f14a6179f3ec3ee3a0da3ccc213e35559e9dd3142397498e11c097a36",
+    "source_manifest": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/b-vm-adaptation-001-packet-labels.json",
+    "source_manifest_sha256": "e2f99843160b2126daa4bef77c75bea627ca59482b455d3f9a070a0fb8d88320",
+    "markov_calibration_manifest": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/b-vm-calibration-001/finalized/dataset.json",
+    "markov_artifact": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/models/artifacts/b-vm-markov-001.json",
+    "markov_artifact_sha256": "dbc517633405dde84d9db72d98ef8f4d1a8ebcc14b2f1060adc37d146c38c7be",
+    "first_window_policy": "uniform",
+    "created_at_utc": "2026-10-21T20:09:51.666110+00:00"
+  },
+  "evaluation_manifest": {
+    "network": "network_b",
+    "role": "evaluation",
+    "run_ids": [
+      "b-vm-evaluation-001"
+    ],
+    "csv": "b-vm-evaluation-001-packet-labels-augmented.csv",
+    "sha256": "3f5d1f0dd95bf7b1ee7a3fbeec5aaee7ef58b55e8091052bb3f5a28cedce83db",
+    "source_windows": "/home/thomas/markov-nids/data/collections/b-vm-evaluation-001/finalized/windows.csv",
+    "source_windows_sha256": "5ae2b5075d1934ff1aaabca44b5df7da20bcf3fe70480b5a724458b595252ccd",
+    "session": "/home/thomas/markov-nids/data/collections/b-vm-evaluation-001/finalized/capture-session.json",
+    "session_sha256": "9cf53d7d7ede63357c4ab0338765f8367980330b1b7aaab85562b04555b94822",
+    "pcap": "/home/thomas/markov-nids/data/collections/b-vm-evaluation-001/finalized/capture.sorted.pcap",
+    "pcap_sha256": "19949bc7d77628de081c8c4c547b1440c51d996ad6af9dbc1388f67e2bf26aaa",
+    "scan_metadata": [
+      {
+        "path": "/home/thomas/markov-nids/data/collections/b-vm-evaluation-001/scan-1.json",
+        "sha256": "db4e1d930da1e33fb1b060a8f3e9bea3c357806553aecf09a3480451c5501fbc"
+      },
+      {
+        "path": "/home/thomas/markov-nids/data/collections/b-vm-evaluation-001/scan-2.json",
+        "sha256": "168a353639d46e33c627f3b2218b749862cdcb07850f9e8519e360f9b28062fc"
+      },
+      {
+        "path": "/home/thomas/markov-nids/data/collections/b-vm-evaluation-001/scan-3.json",
+        "sha256": "20cda36c0fa03fa783d0ac73853efd970cdcc8daac022e3cae4b3cb1d2c34395"
+      },
+      {
+        "path": "/home/thomas/markov-nids/data/collections/b-vm-evaluation-001/scan-4.json",
+        "sha256": "9ff9945a5d0f93cf53ab66f8d90fb21129e57a1160266ee77acd2e23d0c1f5e8"
+      },
+      {
+        "path": "/home/thomas/markov-nids/data/collections/b-vm-evaluation-001/scan-5.json",
+        "sha256": "f520bf72f0f344e081e6a557b444f13503fa6664216a0c1781e16c986b63c3ce"
+      }
+    ],
+    "config_sha256": "d2bdf731bdc1a8c8fe61d6276fbdad524cc0237573bdc74ca7e1d87461bbe7c7",
+    "label_policy": "window contains a protocol-attributed scan SYN",
+    "partial_edge_windows_dropped": 2,
+    "rows": 92,
+    "positive_windows": 15,
+    "original_pcap": "/home/thomas/markov-nids/data/collections/b-vm-evaluation-001/capture.pcap",
+    "original_pcap_sha256": "da226f19a88cb7a56e7c332a83f3fa2230d1930e0768791555f74eae8cafdaae",
+    "ordering_audit_sha256": "a27459b73ceebd7720f517820dc5f0a798a8e1746ea5fb767ec01138e3b1ca3c",
+    "acquisition_clock_sha256": "4bf570d7df9071c4396c87401d1cfc039832a5b78a81d7a4a5e590d49a910f39",
+    "original_manifest": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/b-vm-evaluation-001/finalized/dataset.json",
+    "original_manifest_sha256": "5fc317943e3e0058307173f796e18f4d95078885ace9b35754e67a9124ebba48",
+    "packet_label_audit": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/b-vm-evaluation-001-packet-labels-packet-audit.json",
+    "packet_label_audit_sha256": "1b74ad3712111e0a2f3911b8cc78ea972c602095d14a5dd91cf0d48582563938",
+    "source_manifest": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/processed/b-vm-evaluation-001-packet-labels.json",
+    "source_manifest_sha256": "f74deffb531ecd27c281016fcaf5e67378b37548dde51e122b9175ef0fc11515",
+    "markov_calibration_manifest": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/data/b-vm-calibration-001/finalized/dataset.json",
+    "markov_artifact": "/Users/thomaschoo/Downloads/COMP-631/markov-nids/models/artifacts/b-vm-markov-001.json",
+    "markov_artifact_sha256": "dbc517633405dde84d9db72d98ef8f4d1a8ebcc14b2f1060adc37d146c38c7be",
+    "first_window_policy": "uniform",
+    "created_at_utc": "2026-10-21T20:09:53.015864+00:00"
+  },
+  "B_calibration_manifest": {
+    "network": "network_b",
+    "role": "calibration",
+    "run_ids": [
+      "b-vm-calibration-001"
+    ],
+    "csv": "dataset.csv",
+    "sha256": "e3583e2c358f124bf71d9be62991d077b2b5eab9ce3d28fc1a34509e40d6383d",
+    "source_windows": "/home/thomas/markov-nids/data/collections/b-vm-calibration-001/finalized/windows.csv",
+    "source_windows_sha256": "ef99d2a75a01dec7795aa7fe78357b10804122d047d7ac376fc8e69795ba0d09",
+    "session": "/home/thomas/markov-nids/data/collections/b-vm-calibration-001/finalized/capture-session.json",
+    "session_sha256": "f3d3496db9f13685f92f159ffae5ace15053073648267e16e73b64de73205765",
+    "pcap": "/home/thomas/markov-nids/data/collections/b-vm-calibration-001/finalized/capture.sorted.pcap",
+    "pcap_sha256": "366f8e2c1f9414fc00855ff044dc3c7076d7813d496aa873c8c66f4262fb95dc",
+    "scan_metadata": [],
+    "config_sha256": "d2bdf731bdc1a8c8fe61d6276fbdad524cc0237573bdc74ca7e1d87461bbe7c7",
+    "label_policy": "half-open scan interval overlap",
+    "partial_edge_windows_dropped": 2,
+    "rows": 102,
+    "positive_windows": 0,
+    "original_pcap": "/home/thomas/markov-nids/data/collections/b-vm-calibration-001/capture.pcap",
+    "original_pcap_sha256": "3b3a77e88c0b482daa2b3ad716eeb055b19942f4d2ec04337e11aaff3a252f5d",
+    "ordering_audit_sha256": "2b69f650a2856b2dc9b7db8c6e6b36e748e84fe7dc46214938c91c9ec87e4bc6",
+    "acquisition_clock_sha256": "938aa2d51bb53955f647b29dd835b427c7acbbe57453c31f6251b4956e951424"
+  },
+  "versions": {
+    "python": "3.14.7",
+    "numpy": "2.5.4",
+    "sklearn": "1.9.1"
+  },
+  "sampling_strategy": "balanced",
+  "sampling": "Seeded class-balanced nested prefixes without replacement; odd subsets have one extra benign row.",
+  "note": "Evaluation is for reporting all predefined conditions; do not select parameters against these scores.",
+  "results": [
+    {
+      "fraction": 0.0,
+      "rows": 0,
+      "indices": [],
+      "class_counts": {
+        "0": 0,
+        "1": 0
+      },
+      "models": {
+        "baseline": {
+          "f1": 0.8,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "confusion": {
+            "TP": 10,
+            "FP": 0,
+            "TN": 77,
+            "FN": 5
+          },
+          "losses": [],
+          "artifact_sha256": "0cc4b4d405cdb38767f1981f5d3c6b1da1bf16f35b19076df00d9a560ef4c898"
+        },
+        "enhanced": {
+          "f1": 0.9285714285714286,
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "confusion": {
+            "TP": 13,
+            "FP": 0,
+            "TN": 77,
+            "FN": 2
+          },
+          "losses": [],
+          "artifact_sha256": "b4b0c43e5c92c8906d5994a504d2e2c3285d0b712681f14a220f6e19e8170fa0"
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "fraction": 0.01,
+      "rows": 0,
+      "indices": [],
+      "class_counts": {
+        "0": 0,
+        "1": 0
+      },
+      "models": {},
+      "status": "skipped",
+      "reason": "Nonzero fraction rounds to zero rows; collect a larger adaptation pool"
+    },
+    {
+      "fraction": 0.05,
+      "rows": 4,
+      "indices": [
+        0,
+        4,
+        30,
+        51
+      ],
+      "class_counts": {
+        "0": 2,
+        "1": 2
+      },
+      "models": {
+        "baseline": {
+          "f1": 0.8,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "confusion": {
+            "TP": 10,
+            "FP": 0,
+            "TN": 77,
+            "FN": 5
+          },
+          "losses": [
+            0.42560428187668914,
+            0.42508210663960794,
+            0.4245611722626475,
+            0.4240414748066956,
+            0.4235230103417172
+          ],
+          "artifact_sha256": "2a53135a5c8f80c9adb42e139e677aff993f543b2864546e670eae74371ad783"
+        },
+        "enhanced": {
+          "f1": 0.9285714285714286,
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "confusion": {
+            "TP": 13,
+            "FP": 0,
+            "TN": 77,
+            "FN": 2
+          },
+          "losses": [
+            0.35207611483173634,
+            0.34907411473785027,
+            0.34613412535238675,
+            0.3432546405509438,
+            0.3404341858495953
+          ],
+          "artifact_sha256": "b0d5e29ff5df52657b9f44ef7e73f6b1c9f1a28082ce806922914f32ec99c7a2"
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "fraction": 0.1,
+      "rows": 9,
+      "indices": [
+        0,
+        4,
+        30,
+        51,
+        8,
+        14,
+        82,
+        16,
+        18
+      ],
+      "class_counts": {
+        "0": 5,
+        "1": 4
+      },
+      "models": {
+        "baseline": {
+          "f1": 0.8,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "confusion": {
+            "TP": 10,
+            "FP": 0,
+            "TN": 77,
+            "FN": 5
+          },
+          "losses": [
+            0.3784529131190087,
+            0.37778404000935245,
+            0.3771175430290527,
+            0.3764557243172019,
+            0.37579469446571057
+          ],
+          "artifact_sha256": "7b25575d0a2299b12a5cd744958e61cd8fc1eebea5d2b3c6a0715dbc1560bf05"
+        },
+        "enhanced": {
+          "f1": 0.9285714285714286,
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "confusion": {
+            "TP": 13,
+            "FP": 0,
+            "TN": 77,
+            "FN": 2
+          },
+          "losses": [
+            0.21295942239501234,
+            0.21243382551740758,
+            0.21191247838609967,
+            0.21139566608249383,
+            0.2108828679204131
+          ],
+          "artifact_sha256": "93c15bd57cd303e6fa6eec74f54a25692794bf6ae609feffa24f8a77125b4010"
+        }
+      },
+      "status": "evaluated"
+    },
+    {
+      "fraction": 0.25,
+      "rows": 22,
+      "indices": [
+        0,
+        4,
+        30,
+        51,
+        8,
+        14,
+        82,
+        16,
+        18,
+        2,
+        1,
+        26,
+        88,
+        50,
+        71,
+        27,
+        63,
+        40,
+        12,
+        28,
+        37,
+        38
+      ],
+      "class_counts": {
+        "0": 11,
+        "1": 11
+      },
+      "models": {
+        "baseline": {
+          "f1": 0.8,
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "confusion": {
+            "TP": 10,
+            "FP": 0,
+            "TN": 77,
+            "FN": 5
+          },
+          "losses": [
+            0.677373760271298,
+            0.6765242807802673,
+            0.6756770216628644,
+            0.6748320030651705,
+            0.6739891888436749
+          ],
+          "artifact_sha256": "939756e3ad9d1dd4985d8c5c7c062c71d371a0c81ffb8e522cc7c9ea36866e68"
+        },
+        "enhanced": {
+          "f1": 0.9285714285714286,
+          "precision": 1.0,
+          "recall": 0.8666666666666667,
+          "confusion": {
+            "TP": 13,
+            "FP": 0,
+            "TN": 77,
+            "FN": 2
+          },
+          "losses": [
+            0.264599376708732,
+            0.26439505785055784,
+            0.26419147903380036,
+            0.2639886368102062,
+            0.26378674203752994
+          ],
+          "artifact_sha256": "73e7c0efe20d7903fa11106f5b4c19c0cc6520d1ad27416dd475950eb83864c2"
+        }
+      },
+      "status": "evaluated"
+    }
+  ]
+}

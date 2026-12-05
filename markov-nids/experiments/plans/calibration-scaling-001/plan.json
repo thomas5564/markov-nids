@@ -1,0 +1,25 @@
+{
+  "status": "exploratory",
+  "protocol": "Four-way comparison. New models standardize the four counts as (raw - mean) / sd using the benign calibration capture of the window's own network (A or B), fixed once. Markov feature, classifier settings, seed and fine-tuning are unchanged. A-fixed rows come from fresh-b-replication-001. B evaluation captures were already inspected.",
+  "config_sha256": "b72308a9ff35b58f33852cccb2d9b39296775ed3907daa191ca544933c2f955a",
+  "b_sessions": [
+    "b-balanced-adaptation-002",
+    "b-fresh-evaluation-001",
+    "b-fresh-evaluation-002",
+    "b-fresh-evaluation-003"
+  ],
+  "fixed_artifact_sha256": {
+    "experiments/results/a-training-repair-001/a-training-packet-labels.json": "51cbdf80261d49d1dea219081e2284985e136453309a43b0e16d47fe124e3fa5",
+    "experiments/results/a-training-repair-001/a-training-packet-labels-augmented.json": "c69f370577c7a4460fc1c637f511886303746d0a1116793238ca719c27d7d6ec",
+    "data/a-vm-calibration-001/finalized/dataset.json": "fa808f0bd30655be6413f9ea9ae2b47817fc60b34d65cda5ed786402bd25463f",
+    "data/b-vm-calibration-001/finalized/dataset.json": "915f947c110807bf34e41b4113e256f732847ba4d17ad695e2d70e562b1e8d25",
+    "experiments/results/fresh-b-replication-001/metrics.csv": "aac99747cbb8461b7c1ad51468b5d6abd436beab1ff62d1b9698f813fa01db21",
+    "experiments/results/a-training-repair-001/a-repaired-baseline.joblib": "0fb04f659aaf89c6c7fd3f5b3e2dddff8d4c3fc5397aa404320ca616ba9eb190",
+    "experiments/results/a-training-repair-001/a-repaired-enhanced.joblib": "53944a03fd013c7b014aa523e51ad71e7b28d89447a19aa5f533097cfe28de5f",
+    "models/artifacts/b-vm-markov-001.json": "dbc517633405dde84d9db72d98ef8f4d1a8ebcc14b2f1060adc37d146c38c7be",
+    "experiments/results/fresh-b-replication-001/b-balanced-adaptation-002-augmented.json": "477a4adb7c2146888de914e9eba2a36fbb4b0b8d0cf6520a7ed09ec3c558b7e9",
+    "experiments/results/fresh-b-replication-001/b-fresh-evaluation-001-augmented.json": "d8a3de31305c5bfe90b4d91f53730fc2d42e314571aa8a827ca35aad577c3c55",
+    "experiments/results/fresh-b-replication-001/b-fresh-evaluation-002-augmented.json": "de52a10979d5ff369dd1503b92dc5e4c958ca6d278b27babe18b4552469602bf",
+    "experiments/results/fresh-b-replication-001/b-fresh-evaluation-003-augmented.json": "fb16f358b95b1134c40f2ab21932d4c54cf0c77d7f2a2674c9abf188b67f06fd"
+  }
+}

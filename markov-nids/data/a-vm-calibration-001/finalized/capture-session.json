@@ -1,0 +1,12 @@
+{
+  "network": "network_a",
+  "role": "calibration",
+  "run_id": "a-vm-calibration-001",
+  "controlled_lab_capture": true,
+  "capture_start": 1792605360.784909,
+  "capture_end": 1792606151.236757,
+  "pcap": "capture.sorted.pcap",
+  "pcap_sha256": "f8d2a749a378fbf4a8984b1eb44e4b22678ae28d3415b7b03393bc93bd0de306",
+  "benign_only": true,
+  "scan_metadata": []
+}

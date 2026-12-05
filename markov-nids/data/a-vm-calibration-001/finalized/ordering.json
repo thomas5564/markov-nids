@@ -1,0 +1,7 @@
+{
+  "packet_count": 89517,
+  "backward_adjacent_pairs": 255,
+  "policy": "Stable timestamp sort; original record bytes and timestamp precision preserved",
+  "original_pcap_sha256": "0ada4239872fae5a405eae790c41fee52556d56876fb6569b04c73357c016d96",
+  "sorted_pcap_sha256": "f8d2a749a378fbf4a8984b1eb44e4b22678ae28d3415b7b03393bc93bd0de306"
+}
